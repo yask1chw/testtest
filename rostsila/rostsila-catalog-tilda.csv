@@ -1,66 +1,66 @@
-﻿External ID;SKU;Brand;Category;Title;Price;Description;Text;Photo;Parent UID;Editions
-RS-BLADE;RS-BLADE;ROSTSILA;Отвалы;Отвал;195000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+﻿Tilda UID;Brand;SKU;Category;Title;Description;Text;Photo;Price;Editions;External ID;Parent UID
+;ROSTSILA;RS-BLADE;Отвалы;Отвал;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-BLADE-01 · Грузоподъёмность машины — 3000, Ширина, мм — 2800, Ширина очистки, мм — 2495, Высота отвала, мм — 980, Тип поворота — механический, Масса, кг — 740
 RS-BLADE-02 · Грузоподъёмность машины — 3000, Ширина, мм — 2800, Ширина очистки, мм — 2495, Высота отвала, мм — 980, Тип поворота — гидравлический, Масса, кг — 740
 RS-BLADE-03 · Грузоподъёмность машины — 4000, Ширина, мм — 3000, Ширина очистки, мм — 2670, Высота отвала, мм — 1100, Тип поворота — механический, Масса, кг — 860
 RS-BLADE-04 · Грузоподъёмность машины — 4000, Ширина, мм — 3000, Ширина очистки, мм — 2670, Высота отвала, мм — 1100, Тип поворота — гидравлический, Масса, кг — 860
 RS-BLADE-05 · Грузоподъёмность машины — 5000, Ширина, мм — 3500, Ширина очистки, мм — 3120, Высота отвала, мм — 1100, Тип поворота — механический, Масса, кг — 970
-RS-BLADE-06 · Грузоподъёмность машины — 5000, Ширина, мм — 3500, Ширина очистки, мм — 3120, Высота отвала, мм — 1100, Тип поворота — гидравлический, Масса, кг — 970";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;;
-RS-BLADE-01;RS-BLADE-01;ROSTSILA;Отвалы;Отвал;195000;Цена указана с НДС.;"Грузоподъёмность машины — 3000
+RS-BLADE-06 · Грузоподъёмность машины — 5000, Ширина, мм — 3500, Ширина очистки, мм — 3120, Высота отвала, мм — 1100, Тип поворота — гидравлический, Масса, кг — 970";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;195000;;781600100;
+;ROSTSILA;RS-BLADE-01;Отвалы;Отвал;Цена указана с НДС.;"Грузоподъёмность машины — 3000
 Ширина, мм — 2800
 Ширина очистки, мм — 2495
 Высота отвала, мм — 980
 Тип поворота — механический
-Масса, кг — 740";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;RS-BLADE;"Ширина:2800 мм; Тип поворота:Механический"
-RS-BLADE-02;RS-BLADE-02;ROSTSILA;Отвалы;Отвал;230000;Цена указана с НДС.;"Грузоподъёмность машины — 3000
+Масса, кг — 740";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;195000;"Ширина:2800 мм; Тип поворота:Механический";781600101;781600100
+;ROSTSILA;RS-BLADE-02;Отвалы;Отвал;Цена указана с НДС.;"Грузоподъёмность машины — 3000
 Ширина, мм — 2800
 Ширина очистки, мм — 2495
 Высота отвала, мм — 980
 Тип поворота — гидравлический
-Масса, кг — 740";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;RS-BLADE;"Ширина:2800 мм; Тип поворота:Гидравлический"
-RS-BLADE-03;RS-BLADE-03;ROSTSILA;Отвалы;Отвал;245000;Цена указана с НДС.;"Грузоподъёмность машины — 4000
+Масса, кг — 740";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;230000;"Ширина:2800 мм; Тип поворота:Гидравлический";781600102;781600100
+;ROSTSILA;RS-BLADE-03;Отвалы;Отвал;Цена указана с НДС.;"Грузоподъёмность машины — 4000
 Ширина, мм — 3000
 Ширина очистки, мм — 2670
 Высота отвала, мм — 1100
 Тип поворота — механический
-Масса, кг — 860";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;RS-BLADE;"Ширина:3000 мм; Тип поворота:Механический"
-RS-BLADE-04;RS-BLADE-04;ROSTSILA;Отвалы;Отвал;275000;Цена указана с НДС.;"Грузоподъёмность машины — 4000
+Масса, кг — 860";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;245000;"Ширина:3000 мм; Тип поворота:Механический";781600103;781600100
+;ROSTSILA;RS-BLADE-04;Отвалы;Отвал;Цена указана с НДС.;"Грузоподъёмность машины — 4000
 Ширина, мм — 3000
 Ширина очистки, мм — 2670
 Высота отвала, мм — 1100
 Тип поворота — гидравлический
-Масса, кг — 860";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;RS-BLADE;"Ширина:3000 мм; Тип поворота:Гидравлический"
-RS-BLADE-05;RS-BLADE-05;ROSTSILA;Отвалы;Отвал;265000;Цена указана с НДС.;"Грузоподъёмность машины — 5000
+Масса, кг — 860";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;275000;"Ширина:3000 мм; Тип поворота:Гидравлический";781600104;781600100
+;ROSTSILA;RS-BLADE-05;Отвалы;Отвал;Цена указана с НДС.;"Грузоподъёмность машины — 5000
 Ширина, мм — 3500
 Ширина очистки, мм — 3120
 Высота отвала, мм — 1100
 Тип поворота — механический
-Масса, кг — 970";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;RS-BLADE;"Ширина:3500 мм; Тип поворота:Механический"
-RS-BLADE-06;RS-BLADE-06;ROSTSILA;Отвалы;Отвал;295000;Цена указана с НДС.;"Грузоподъёмность машины — 5000
+Масса, кг — 970";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;265000;"Ширина:3500 мм; Тип поворота:Механический";781600105;781600100
+;ROSTSILA;RS-BLADE-06;Отвалы;Отвал;Цена указана с НДС.;"Грузоподъёмность машины — 5000
 Ширина, мм — 3500
 Ширина очистки, мм — 3120
 Высота отвала, мм — 1100
 Тип поворота — гидравлический
-Масса, кг — 970";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;RS-BLADE;"Ширина:3500 мм; Тип поворота:Гидравлический"
-RS-PUSHER;RS-PUSHER;ROSTSILA;Отвалы;Отвал-буртовщик;230000;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
+Масса, кг — 970";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/blade-02.jpg;295000;"Ширина:3500 мм; Тип поворота:Гидравлический";781600106;781600100
+;ROSTSILA;RS-PUSHER;Отвалы;Отвал-буртовщик;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
 Высота отвала, мм — 1000
 Длина рамы отвала, мм — 2000÷ 5000
 Конструкция отвала — Разборная (съёмная лопата)
 
 Характеристики по исполнениям
 RS-PUSHER-01 · Ширина, мм — 2000, Масса, кг — 600
-RS-PUSHER-02 · Ширина, мм — 3500, Масса, кг — 800";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-02.jpg;;
-RS-PUSHER-01;RS-PUSHER-01;ROSTSILA;Отвалы;Отвал-буртовщик;230000;Цена указана с НДС.;"Ширина, мм — 2000
+RS-PUSHER-02 · Ширина, мм — 3500, Масса, кг — 800";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-02.jpg;230000;;781600200;
+;ROSTSILA;RS-PUSHER-01;Отвалы;Отвал-буртовщик;Цена указана с НДС.;"Ширина, мм — 2000
 Высота отвала, мм — 1000
 Длина рамы отвала, мм — 2000÷ 5000
 Конструкция отвала — Разборная (съёмная лопата)
-Масса, кг — 600";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-02.jpg;RS-PUSHER;Ширина:2000 мм
-RS-PUSHER-02;RS-PUSHER-02;ROSTSILA;Отвалы;Отвал-буртовщик;260000;Цена указана с НДС.;"Ширина, мм — 3500
+Масса, кг — 600";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-02.jpg;230000;Ширина:2000 мм;781600201;781600200
+;ROSTSILA;RS-PUSHER-02;Отвалы;Отвал-буртовщик;Цена указана с НДС.;"Ширина, мм — 3500
 Высота отвала, мм — 1000
 Длина рамы отвала, мм — 2000÷ 5000
 Конструкция отвала — Разборная (съёмная лопата)
-Масса, кг — 800";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-02.jpg;RS-PUSHER;Ширина:3500 мм
-RS-COUPLER;RS-COUPLER;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);120000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 800";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pusher-02.jpg;260000;Ширина:3500 мм;781600202;781600200
+;ROSTSILA;RS-COUPLER;Быстросъём;Быстросъём (квик-каплер);Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-COUPLER-01 · Тип присоединения — Механический, Грузоподъёмность, кг — 2000, Масса, кг — 240
 RS-COUPLER-02 · Тип присоединения — Механический, Грузоподъёмность, кг — 3000, Масса, кг — 270
 RS-COUPLER-03 · Тип присоединения — Механический, Грузоподъёмность, кг — 4000, Масса, кг — 390
@@ -68,53 +68,53 @@ RS-COUPLER-04 · Тип присоединения — Механический,
 RS-COUPLER-05 · Тип присоединения — Гидравлический, Грузоподъёмность, кг — 2000, Масса, кг — 260
 RS-COUPLER-06 · Тип присоединения — Гидравлический, Грузоподъёмность, кг — 3000, Масса, кг — 310
 RS-COUPLER-07 · Тип присоединения — Гидравлический, Грузоподъёмность, кг — 4000, Масса, кг — 320
-RS-COUPLER-08 · Тип присоединения — Гидравлический, Грузоподъёмность, кг — 5000, Масса, кг — 390";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;;
-RS-COUPLER-01;RS-COUPLER-01;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);120000;Цена указана с НДС.;"Тип присоединения — Механический
+RS-COUPLER-08 · Тип присоединения — Гидравлический, Грузоподъёмность, кг — 5000, Масса, кг — 390";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;120000;;781600300;
+;ROSTSILA;RS-COUPLER-01;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Механический
 Грузоподъёмность, кг — 2000
-Масса, кг — 240";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Механический; Грузоподъёмность:2000 кг"
-RS-COUPLER-02;RS-COUPLER-02;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);130000;Цена указана с НДС.;"Тип присоединения — Механический
+Масса, кг — 240";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;120000;"Тип присоединения:Механический; Грузоподъёмность:2000 кг";781600301;781600300
+;ROSTSILA;RS-COUPLER-02;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Механический
 Грузоподъёмность, кг — 3000
-Масса, кг — 270";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Механический; Грузоподъёмность:3000 кг"
-RS-COUPLER-03;RS-COUPLER-03;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);150000;Цена указана с НДС.;"Тип присоединения — Механический
+Масса, кг — 270";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;130000;"Тип присоединения:Механический; Грузоподъёмность:3000 кг";781600302;781600300
+;ROSTSILA;RS-COUPLER-03;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Механический
 Грузоподъёмность, кг — 4000
-Масса, кг — 390";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Механический; Грузоподъёмность:4000 кг"
-RS-COUPLER-04;RS-COUPLER-04;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);165000;Цена указана с НДС.;"Тип присоединения — Механический
+Масса, кг — 390";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;150000;"Тип присоединения:Механический; Грузоподъёмность:4000 кг";781600303;781600300
+;ROSTSILA;RS-COUPLER-04;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Механический
 Грузоподъёмность, кг — 5000
-Масса, кг — 480";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Механический; Грузоподъёмность:5000 кг"
-RS-COUPLER-05;RS-COUPLER-05;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);140000;Цена указана с НДС.;"Тип присоединения — Гидравлический
+Масса, кг — 480";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;165000;"Тип присоединения:Механический; Грузоподъёмность:5000 кг";781600304;781600300
+;ROSTSILA;RS-COUPLER-05;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Гидравлический
 Грузоподъёмность, кг — 2000
-Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Гидравлический; Грузоподъёмность:2000 кг"
-RS-COUPLER-06;RS-COUPLER-06;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);165000;Цена указана с НДС.;"Тип присоединения — Гидравлический
+Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;140000;"Тип присоединения:Гидравлический; Грузоподъёмность:2000 кг";781600305;781600300
+;ROSTSILA;RS-COUPLER-06;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Гидравлический
 Грузоподъёмность, кг — 3000
-Масса, кг — 310";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Гидравлический; Грузоподъёмность:3000 кг"
-RS-COUPLER-07;RS-COUPLER-07;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);185000;Цена указана с НДС.;"Тип присоединения — Гидравлический
+Масса, кг — 310";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;165000;"Тип присоединения:Гидравлический; Грузоподъёмность:3000 кг";781600306;781600300
+;ROSTSILA;RS-COUPLER-07;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Гидравлический
 Грузоподъёмность, кг — 4000
-Масса, кг — 320";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Гидравлический; Грузоподъёмность:4000 кг"
-RS-COUPLER-08;RS-COUPLER-08;ROSTSILA;Быстросъём;Быстросъём (квик-каплер);225000;Цена указана с НДС.;"Тип присоединения — Гидравлический
+Масса, кг — 320";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;185000;"Тип присоединения:Гидравлический; Грузоподъёмность:4000 кг";781600307;781600300
+;ROSTSILA;RS-COUPLER-08;Быстросъём;Быстросъём (квик-каплер);Цена указана с НДС.;"Тип присоединения — Гидравлический
 Грузоподъёмность, кг — 5000
-Масса, кг — 390";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;RS-COUPLER;"Тип присоединения:Гидравлический; Грузоподъёмность:5000 кг"
-RS-LOG-GRAB;RS-LOG-GRAB;ROSTSILA;Захваты;Бревнозахват;320000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 390";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-02.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-03.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/coupler-04.jpg;225000;"Тип присоединения:Гидравлический; Грузоподъёмность:5000 кг";781600308;781600300
+;ROSTSILA;RS-LOG-GRAB;Захваты;Бревнозахват;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-LOG-GRAB-01 · Грузоподъёмность оборудования, кг — 1500÷3000, Ширина, мм — 1500, Закрытый диаметр, мм — 690, Максимальное раскрытие, мм — 1400, Масса, кг — 370
-RS-LOG-GRAB-02 · Грузоподъёмность оборудования, кг — 3000÷5000, Ширина, мм — 1800, Закрытый диаметр, мм — 850, Максимальное раскрытие, мм — 1800, Масса, кг — 1500";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-02.jpg;;
-RS-LOG-GRAB-01;RS-LOG-GRAB-01;ROSTSILA;Захваты;Бревнозахват;320000;Цена указана с НДС.;"Грузоподъёмность оборудования, кг — 1500÷3000
+RS-LOG-GRAB-02 · Грузоподъёмность оборудования, кг — 3000÷5000, Ширина, мм — 1800, Закрытый диаметр, мм — 850, Максимальное раскрытие, мм — 1800, Масса, кг — 1500";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-02.jpg;320000;;781600400;
+;ROSTSILA;RS-LOG-GRAB-01;Захваты;Бревнозахват;Цена указана с НДС.;"Грузоподъёмность оборудования, кг — 1500÷3000
 Ширина, мм — 1500
 Закрытый диаметр, мм — 690
 Максимальное раскрытие, мм — 1400
-Масса, кг — 370";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-02.jpg;RS-LOG-GRAB;Грузоподъёмность:1500–3000 кг
-RS-LOG-GRAB-02;RS-LOG-GRAB-02;ROSTSILA;Захваты;Бревнозахват;450000;Цена указана с НДС.;"Грузоподъёмность оборудования, кг — 3000÷5000
+Масса, кг — 370";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-02.jpg;320000;Грузоподъёмность:1500–3000 кг;781600401;781600400
+;ROSTSILA;RS-LOG-GRAB-02;Захваты;Бревнозахват;Цена указана с НДС.;"Грузоподъёмность оборудования, кг — 3000÷5000
 Ширина, мм — 1800
 Закрытый диаметр, мм — 850
 Максимальное раскрытие, мм — 1800
-Масса, кг — 1500";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-02.jpg;RS-LOG-GRAB;Грузоподъёмность:3000–5000 кг
-RS-BOOM-01;RS-BOOM-01;ROSTSILA;Подъёмное оборудование;Крановая стрела;190000;Цена указана с НДС.;"Вылет, мм — 2500-3500
+Масса, кг — 1500";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/log-grab-02.jpg;450000;Грузоподъёмность:3000–5000 кг;781600402;781600400
+;ROSTSILA;RS-BOOM-01;Подъёмное оборудование;Крановая стрела;Цена указана с НДС.;"Вылет, мм — 2500-3500
 Грузоподъёмность, кг — 1000-5000
-Масса, кг — 350";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/boom-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/boom-02.jpg;;
-RS-BIG-BAG-SCOOP-01;RS-BIG-BAG-SCOOP-01;ROSTSILA;Ковши;Ковш для наполнения биг-бэгов;190000;Цена указана с НДС.;"Ширина ковша, мм — 2050
+Масса, кг — 350";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/boom-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/boom-02.jpg;190000;;781600500;
+;ROSTSILA;RS-BIG-BAG-SCOOP-01;Ковши;Ковш для наполнения биг-бэгов;Цена указана с НДС.;"Ширина ковша, мм — 2050
 Объём ковша, м³ — 2
 Размер окна дозатора, мм — 300 х 300
 Тип заслонки — Распашной с гидравлическим приводом
-Масса, кг — 500";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-scoop-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-scoop-02.jpg;;
-RS-LOADER-BUCKET;RS-LOADER-BUCKET;ROSTSILA;Ковши;Ковш для погрузчика;117000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 500";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-scoop-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-scoop-02.jpg;190000;;781600600;
+;ROSTSILA;RS-LOADER-BUCKET;Ковши;Ковш для погрузчика;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-LOADER-BUCKET-01 · Грузоподъёмность погрузчика, кг — 1200, Объём ковша, м³ — 0,65, Ширина ковша, мм — 1600, Масса, кг — 260
 RS-LOADER-BUCKET-02 · Грузоподъёмность погрузчика, кг — 1500, Объём ковша, м³ — 0,8, Ширина ковша, мм — 2000, Масса, кг — 370
 RS-LOADER-BUCKET-03 · Грузоподъёмность погрузчика, кг — 2000, Объём ковша, м³ — 1,1, Ширина ковша, мм — 2200, Масса, кг — 410
@@ -124,186 +124,186 @@ RS-LOADER-BUCKET-06 · Грузоподъёмность погрузчика, к
 RS-LOADER-BUCKET-07 · Грузоподъёмность погрузчика, кг — 4000, Объём ковша, м³ — 2,25, Ширина ковша, мм — 2500, Масса, кг — 850
 RS-LOADER-BUCKET-08 · Грузоподъёмность погрузчика, кг — 4000, Объём ковша, м³ — 2,45, Ширина ковша, мм — 2500, Масса, кг — 950
 RS-LOADER-BUCKET-09 · Грузоподъёмность погрузчика, кг — 5000, Объём ковша, м³ — 2,7, Ширина ковша, мм — 3000, Масса, кг — 1050
-RS-LOADER-BUCKET-10 · Грузоподъёмность погрузчика, кг — 5000, Объём ковша, м³ — 3,0, Ширина ковша, мм — 3000, Масса, кг — 1150";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;;
-RS-LOADER-BUCKET-01;RS-LOADER-BUCKET-01;ROSTSILA;Ковши;Ковш для погрузчика;117000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1200
+RS-LOADER-BUCKET-10 · Грузоподъёмность погрузчика, кг — 5000, Объём ковша, м³ — 3,0, Ширина ковша, мм — 3000, Масса, кг — 1150";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;117000;;781600700;
+;ROSTSILA;RS-LOADER-BUCKET-01;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1200
 Объём ковша, м³ — 0,65
 Ширина ковша, мм — 1600
-Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:0,65 м³
-RS-LOADER-BUCKET-02;RS-LOADER-BUCKET-02;ROSTSILA;Ковши;Ковш для погрузчика;206000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1500
+Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;117000;Объём:0,65 м³;781600701;781600700
+;ROSTSILA;RS-LOADER-BUCKET-02;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1500
 Объём ковша, м³ — 0,8
 Ширина ковша, мм — 2000
-Масса, кг — 370";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:0,8 м³
-RS-LOADER-BUCKET-03;RS-LOADER-BUCKET-03;ROSTSILA;Ковши;Ковш для погрузчика;230000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2000
+Масса, кг — 370";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;206000;Объём:0,8 м³;781600702;781600700
+;ROSTSILA;RS-LOADER-BUCKET-03;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2000
 Объём ковша, м³ — 1,1
 Ширина ковша, мм — 2200
-Масса, кг — 410";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:1,1 м³
-RS-LOADER-BUCKET-04;RS-LOADER-BUCKET-04;ROSTSILA;Ковши;Ковш для погрузчика;256000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2500
+Масса, кг — 410";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;230000;Объём:1,1 м³;781600703;781600700
+;ROSTSILA;RS-LOADER-BUCKET-04;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2500
 Объём ковша, м³ — 1,4
 Ширина ковша, мм — 2200
-Масса, кг — 600";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:1,4 м³
-RS-LOADER-BUCKET-05;RS-LOADER-BUCKET-05;ROSTSILA;Ковши;Ковш для погрузчика;315000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
+Масса, кг — 600";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;256000;Объём:1,4 м³;781600704;781600700
+;ROSTSILA;RS-LOADER-BUCKET-05;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
 Объём ковша, м³ — 1,8
 Ширина ковша, мм — 2500
-Масса, кг — 700";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:1,8 м³
-RS-LOADER-BUCKET-06;RS-LOADER-BUCKET-06;ROSTSILA;Ковши;Ковш для погрузчика;335000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
+Масса, кг — 700";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;315000;Объём:1,8 м³;781600705;781600700
+;ROSTSILA;RS-LOADER-BUCKET-06;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
 Объём ковша, м³ — 2,0
 Ширина ковша, мм — 2500
-Масса, кг — 800";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:2,0 м³
-RS-LOADER-BUCKET-07;RS-LOADER-BUCKET-07;ROSTSILA;Ковши;Ковш для погрузчика;368000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
+Масса, кг — 800";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;335000;Объём:2,0 м³;781600706;781600700
+;ROSTSILA;RS-LOADER-BUCKET-07;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
 Объём ковша, м³ — 2,25
 Ширина ковша, мм — 2500
-Масса, кг — 850";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:2,25 м³
-RS-LOADER-BUCKET-08;RS-LOADER-BUCKET-08;ROSTSILA;Ковши;Ковш для погрузчика;410000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
+Масса, кг — 850";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;368000;Объём:2,25 м³;781600707;781600700
+;ROSTSILA;RS-LOADER-BUCKET-08;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
 Объём ковша, м³ — 2,45
 Ширина ковша, мм — 2500
-Масса, кг — 950";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:2,45 м³
-RS-LOADER-BUCKET-09;RS-LOADER-BUCKET-09;ROSTSILA;Ковши;Ковш для погрузчика;435000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 5000
+Масса, кг — 950";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;410000;Объём:2,45 м³;781600708;781600700
+;ROSTSILA;RS-LOADER-BUCKET-09;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 5000
 Объём ковша, м³ — 2,7
 Ширина ковша, мм — 3000
-Масса, кг — 1050";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:2,7 м³
-RS-LOADER-BUCKET-10;RS-LOADER-BUCKET-10;ROSTSILA;Ковши;Ковш для погрузчика;468000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 5000
+Масса, кг — 1050";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;435000;Объём:2,7 м³;781600709;781600700
+;ROSTSILA;RS-LOADER-BUCKET-10;Ковши;Ковш для погрузчика;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 5000
 Объём ковша, м³ — 3,0
 Ширина ковша, мм — 3000
-Масса, кг — 1150";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;RS-LOADER-BUCKET;Объём:3,0 м³
-RS-BACKHOE-BUCKET;RS-BACKHOE-BUCKET;ROSTSILA;Ковши;Ковш универсальный для экскаватора-погрузчика;42000;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
+Масса, кг — 1150";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/loader-bucket-02.jpg;468000;Объём:3,0 м³;781600710;781600700
+;ROSTSILA;RS-BACKHOE-BUCKET;Ковши;Ковш универсальный для экскаватора-погрузчика;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
 Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
 
 Характеристики по исполнениям
 RS-BACKHOE-BUCKET-01 · Ширина ковша, мм — 300, Масса, кг — 90
 RS-BACKHOE-BUCKET-02 · Ширина ковша, мм — 400, Масса, кг — 110
 RS-BACKHOE-BUCKET-03 · Ширина ковша, мм — 600, Масса, кг — 140
-RS-BACKHOE-BUCKET-04 · Ширина ковша, мм — 800, Масса, кг — 156";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;;
-RS-BACKHOE-BUCKET-01;RS-BACKHOE-BUCKET-01;ROSTSILA;Ковши;Ковш универсальный для экскаватора-погрузчика;42000;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
+RS-BACKHOE-BUCKET-04 · Ширина ковша, мм — 800, Масса, кг — 156";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;42000;;781600800;
+;ROSTSILA;RS-BACKHOE-BUCKET-01;Ковши;Ковш универсальный для экскаватора-погрузчика;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
 Ширина ковша, мм — 300
-Масса, кг — 90";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;RS-BACKHOE-BUCKET;Ширина:300 мм
-RS-BACKHOE-BUCKET-02;RS-BACKHOE-BUCKET-02;ROSTSILA;Ковши;Ковш универсальный для экскаватора-погрузчика;45000;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
+Масса, кг — 90";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;42000;Ширина:300 мм;781600801;781600800
+;ROSTSILA;RS-BACKHOE-BUCKET-02;Ковши;Ковш универсальный для экскаватора-погрузчика;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
 Ширина ковша, мм — 400
-Масса, кг — 110";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;RS-BACKHOE-BUCKET;Ширина:400 мм
-RS-BACKHOE-BUCKET-03;RS-BACKHOE-BUCKET-03;ROSTSILA;Ковши;Ковш универсальный для экскаватора-погрузчика;49000;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
+Масса, кг — 110";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;45000;Ширина:400 мм;781600802;781600800
+;ROSTSILA;RS-BACKHOE-BUCKET-03;Ковши;Ковш универсальный для экскаватора-погрузчика;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
 Ширина ковша, мм — 600
-Масса, кг — 140";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;RS-BACKHOE-BUCKET;Ширина:600 мм
-RS-BACKHOE-BUCKET-04;RS-BACKHOE-BUCKET-04;ROSTSILA;Ковши;Ковш универсальный для экскаватора-погрузчика;67000;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
+Масса, кг — 140";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;49000;Ширина:600 мм;781600803;781600800
+;ROSTSILA;RS-BACKHOE-BUCKET-04;Ковши;Ковш универсальный для экскаватора-погрузчика;Цена указана с НДС.;"Грузоподъёмность экскаватора-погрузчика, кг — 1000-3000
 Ширина ковша, мм — 800
-Масса, кг — 156";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;RS-BACKHOE-BUCKET;Ширина:800 мм
-RS-GRAIN-BUCKET;RS-GRAIN-BUCKET;ROSTSILA;Ковши;Зерновой ковш;210000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 156";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/backhoe-bucket-02.jpg;67000;Ширина:800 мм;781600804;781600800
+;ROSTSILA;RS-GRAIN-BUCKET;Ковши;Зерновой ковш;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-GRAIN-BUCKET-01 · Ширина, мм — 2200, Объём ковша, м³ — 1,6, Высота, мм — 1130, Масса, кг — 490
 RS-GRAIN-BUCKET-02 · Ширина, мм — 2200, Объём ковша, м³ — 2, Высота, мм — 1250, Масса, кг — 530
 RS-GRAIN-BUCKET-03 · Ширина, мм — 2450, Объём ковша, м³ — 2, Высота, мм — 1185, Масса, кг — 480
 RS-GRAIN-BUCKET-04 · Ширина, мм — 2450, Объём ковша, м³ — 2,5, Высота, мм — 1280, Масса, кг — 575
-RS-GRAIN-BUCKET-05 · Ширина, мм — 2450, Объём ковша, м³ — 3, Высота, мм — 1380, Масса, кг — 670";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;;
-RS-GRAIN-BUCKET-01;RS-GRAIN-BUCKET-01;ROSTSILA;Ковши;Зерновой ковш;210000;Цена указана с НДС.;"Ширина, мм — 2200
+RS-GRAIN-BUCKET-05 · Ширина, мм — 2450, Объём ковша, м³ — 3, Высота, мм — 1380, Масса, кг — 670";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;210000;;781600900;
+;ROSTSILA;RS-GRAIN-BUCKET-01;Ковши;Зерновой ковш;Цена указана с НДС.;"Ширина, мм — 2200
 Объём ковша, м³ — 1,6
 Высота, мм — 1130
-Масса, кг — 490";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;RS-GRAIN-BUCKET;"Объём:1,6 м³; Ширина:2200 мм"
-RS-GRAIN-BUCKET-02;RS-GRAIN-BUCKET-02;ROSTSILA;Ковши;Зерновой ковш;225000;Цена указана с НДС.;"Ширина, мм — 2200
+Масса, кг — 490";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;210000;"Объём:1,6 м³; Ширина:2200 мм";781600901;781600900
+;ROSTSILA;RS-GRAIN-BUCKET-02;Ковши;Зерновой ковш;Цена указана с НДС.;"Ширина, мм — 2200
 Объём ковша, м³ — 2
 Высота, мм — 1250
-Масса, кг — 530";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;RS-GRAIN-BUCKET;"Объём:2 м³; Ширина:2200 мм"
-RS-GRAIN-BUCKET-03;RS-GRAIN-BUCKET-03;ROSTSILA;Ковши;Зерновой ковш;235000;Цена указана с НДС.;"Ширина, мм — 2450
+Масса, кг — 530";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;225000;"Объём:2 м³; Ширина:2200 мм";781600902;781600900
+;ROSTSILA;RS-GRAIN-BUCKET-03;Ковши;Зерновой ковш;Цена указана с НДС.;"Ширина, мм — 2450
 Объём ковша, м³ — 2
 Высота, мм — 1185
-Масса, кг — 480";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;RS-GRAIN-BUCKET;"Объём:2 м³; Ширина:2450 мм"
-RS-GRAIN-BUCKET-04;RS-GRAIN-BUCKET-04;ROSTSILA;Ковши;Зерновой ковш;250000;Цена указана с НДС.;"Ширина, мм — 2450
+Масса, кг — 480";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;235000;"Объём:2 м³; Ширина:2450 мм";781600903;781600900
+;ROSTSILA;RS-GRAIN-BUCKET-04;Ковши;Зерновой ковш;Цена указана с НДС.;"Ширина, мм — 2450
 Объём ковша, м³ — 2,5
 Высота, мм — 1280
-Масса, кг — 575";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;RS-GRAIN-BUCKET;"Объём:2,5 м³; Ширина:2450 мм"
-RS-GRAIN-BUCKET-05;RS-GRAIN-BUCKET-05;ROSTSILA;Ковши;Зерновой ковш;275000;Цена указана с НДС.;"Ширина, мм — 2450
+Масса, кг — 575";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;250000;"Объём:2,5 м³; Ширина:2450 мм";781600904;781600900
+;ROSTSILA;RS-GRAIN-BUCKET-05;Ковши;Зерновой ковш;Цена указана с НДС.;"Ширина, мм — 2450
 Объём ковша, м³ — 3
 Высота, мм — 1380
-Масса, кг — 670";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;RS-GRAIN-BUCKET;"Объём:3 м³; Ширина:2450 мм"
-RS-JAW-BUCKET;RS-JAW-BUCKET;ROSTSILA;Ковши;Челюстной ковш;250000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 670";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grain-bucket-02.jpg;275000;"Объём:3 м³; Ширина:2450 мм";781600905;781600900
+;ROSTSILA;RS-JAW-BUCKET;Ковши;Челюстной ковш;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-JAW-BUCKET-01 · Грузоподъёмность погрузчика, кг — 1200, Ширина ковша, мм — 1600, Объём ковша, м³ — 0,3, Масса, кг — 370
 RS-JAW-BUCKET-02 · Грузоподъёмность погрузчика, кг — 1500, Ширина ковша, мм — 2000, Объём ковша, м³ — 0,66, Масса, кг — 490
 RS-JAW-BUCKET-03 · Грузоподъёмность погрузчика, кг — 2000, Ширина ковша, мм — 2200, Объём ковша, м³ — 0,9, Масса, кг — 790
 RS-JAW-BUCKET-04 · Грузоподъёмность погрузчика, кг — 2500, Ширина ковша, мм — 2400, Объём ковша, м³ — 1,2, Масса, кг — 850
 RS-JAW-BUCKET-05 · Грузоподъёмность погрузчика, кг — 3000, Ширина ковша, мм — 2550, Объём ковша, м³ — 1,6, Масса, кг — 1050
-RS-JAW-BUCKET-06 · Грузоподъёмность погрузчика, кг — 4000, Ширина ковша, мм — 2550, Объём ковша, м³ — 1,8, Масса, кг — 1250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;;
-RS-JAW-BUCKET-01;RS-JAW-BUCKET-01;ROSTSILA;Ковши;Челюстной ковш;250000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1200
+RS-JAW-BUCKET-06 · Грузоподъёмность погрузчика, кг — 4000, Ширина ковша, мм — 2550, Объём ковша, м³ — 1,8, Масса, кг — 1250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;250000;;781601000;
+;ROSTSILA;RS-JAW-BUCKET-01;Ковши;Челюстной ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1200
 Ширина ковша, мм — 1600
 Объём ковша, м³ — 0,3
-Масса, кг — 370";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;RS-JAW-BUCKET;Объём:0,3 м³
-RS-JAW-BUCKET-02;RS-JAW-BUCKET-02;ROSTSILA;Ковши;Челюстной ковш;255000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1500
+Масса, кг — 370";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;250000;Объём:0,3 м³;781601001;781601000
+;ROSTSILA;RS-JAW-BUCKET-02;Ковши;Челюстной ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 1500
 Ширина ковша, мм — 2000
 Объём ковша, м³ — 0,66
-Масса, кг — 490";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;RS-JAW-BUCKET;Объём:0,66 м³
-RS-JAW-BUCKET-03;RS-JAW-BUCKET-03;ROSTSILA;Ковши;Челюстной ковш;330000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2000
+Масса, кг — 490";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;255000;Объём:0,66 м³;781601002;781601000
+;ROSTSILA;RS-JAW-BUCKET-03;Ковши;Челюстной ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2000
 Ширина ковша, мм — 2200
 Объём ковша, м³ — 0,9
-Масса, кг — 790";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;RS-JAW-BUCKET;Объём:0,9 м³
-RS-JAW-BUCKET-04;RS-JAW-BUCKET-04;ROSTSILA;Ковши;Челюстной ковш;340000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2500
+Масса, кг — 790";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;330000;Объём:0,9 м³;781601003;781601000
+;ROSTSILA;RS-JAW-BUCKET-04;Ковши;Челюстной ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 2500
 Ширина ковша, мм — 2400
 Объём ковша, м³ — 1,2
-Масса, кг — 850";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;RS-JAW-BUCKET;Объём:1,2 м³
-RS-JAW-BUCKET-05;RS-JAW-BUCKET-05;ROSTSILA;Ковши;Челюстной ковш;380000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
+Масса, кг — 850";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;340000;Объём:1,2 м³;781601004;781601000
+;ROSTSILA;RS-JAW-BUCKET-05;Ковши;Челюстной ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
 Ширина ковша, мм — 2550
 Объём ковша, м³ — 1,6
-Масса, кг — 1050";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;RS-JAW-BUCKET;Объём:1,6 м³
-RS-JAW-BUCKET-06;RS-JAW-BUCKET-06;ROSTSILA;Ковши;Челюстной ковш;405000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
+Масса, кг — 1050";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;380000;Объём:1,6 м³;781601005;781601000
+;ROSTSILA;RS-JAW-BUCKET-06;Ковши;Челюстной ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
 Ширина ковша, мм — 2550
 Объём ковша, м³ — 1,8
-Масса, кг — 1250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;RS-JAW-BUCKET;Объём:1,8 м³
-RS-SCREEN-BUCKET;RS-SCREEN-BUCKET;ROSTSILA;Ковши;Просеивающий ковш;315000;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
+Масса, кг — 1250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/jaw-bucket-02.jpg;405000;Объём:1,8 м³;781601006;781601000
+;ROSTSILA;RS-SCREEN-BUCKET;Ковши;Просеивающий ковш;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
 Размер ячейки, мм — 90÷150
 
 Характеристики по исполнениям
 RS-SCREEN-BUCKET-01 · Грузоподъёмность погрузчика, кг — 3000, Ширина ковша, мм — 2450, Объём ковша, м³ — 2, Масса, кг — 750
 RS-SCREEN-BUCKET-02 · Грузоподъёмность погрузчика, кг — 4000, Ширина ковша, мм — 2450, Объём ковша, м³ — 2,5, Масса, кг — 875
-RS-SCREEN-BUCKET-03 · Грузоподъёмность погрузчика, кг — 5000, Ширина ковша, мм — 3000, Объём ковша, м³ — 3, Масса, кг — 1220";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;;
-RS-SCREEN-BUCKET-01;RS-SCREEN-BUCKET-01;ROSTSILA;Ковши;Просеивающий ковш;315000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
+RS-SCREEN-BUCKET-03 · Грузоподъёмность погрузчика, кг — 5000, Ширина ковша, мм — 3000, Объём ковша, м³ — 3, Масса, кг — 1220";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;315000;;781601100;
+;ROSTSILA;RS-SCREEN-BUCKET-01;Ковши;Просеивающий ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 3000
 Ширина ковша, мм — 2450
 Объём ковша, м³ — 2
 Размер ячейки, мм — 90÷150
-Масса, кг — 750";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;RS-SCREEN-BUCKET;Объём:2 м³
-RS-SCREEN-BUCKET-02;RS-SCREEN-BUCKET-02;ROSTSILA;Ковши;Просеивающий ковш;350000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
+Масса, кг — 750";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;315000;Объём:2 м³;781601101;781601100
+;ROSTSILA;RS-SCREEN-BUCKET-02;Ковши;Просеивающий ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 4000
 Ширина ковша, мм — 2450
 Объём ковша, м³ — 2,5
 Размер ячейки, мм — 90÷150
-Масса, кг — 875";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;RS-SCREEN-BUCKET;Объём:2,5 м³
-RS-SCREEN-BUCKET-03;RS-SCREEN-BUCKET-03;ROSTSILA;Ковши;Просеивающий ковш;410000;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 5000
+Масса, кг — 875";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;350000;Объём:2,5 м³;781601102;781601100
+;ROSTSILA;RS-SCREEN-BUCKET-03;Ковши;Просеивающий ковш;Цена указана с НДС.;"Грузоподъёмность погрузчика, кг — 5000
 Ширина ковша, мм — 3000
 Объём ковша, м³ — 3
 Размер ячейки, мм — 90÷150
-Масса, кг — 1220";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;RS-SCREEN-BUCKET;Объём:3 м³
-RS-GRAPPLE-BUCKET;RS-GRAPPLE-BUCKET;ROSTSILA;Ковши;Ковш с прижимом;490000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 1220";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/screen-bucket-01.jpg;410000;Объём:3 м³;781601103;781601100
+;ROSTSILA;RS-GRAPPLE-BUCKET;Ковши;Ковш с прижимом;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-GRAPPLE-BUCKET-01 · Грузоподъёмность, кг — 3000, Ширина ковша, мм — 2450, Объём ковша, м³ — 2,5, Максимальное раскрытие, мм — 1800, Масса, кг — 1050
-RS-GRAPPLE-BUCKET-02 · Грузоподъёмность, кг — 5000, Ширина ковша, мм — 3000, Объём ковша, м³ — 3, Максимальное раскрытие, мм — 2000, Масса, кг — 1200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grapple-bucket-01.jpg;;
-RS-GRAPPLE-BUCKET-01;RS-GRAPPLE-BUCKET-01;ROSTSILA;Ковши;Ковш с прижимом;490000;Цена указана с НДС.;"Грузоподъёмность, кг — 3000
+RS-GRAPPLE-BUCKET-02 · Грузоподъёмность, кг — 5000, Ширина ковша, мм — 3000, Объём ковша, м³ — 3, Максимальное раскрытие, мм — 2000, Масса, кг — 1200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grapple-bucket-01.jpg;490000;;781601200;
+;ROSTSILA;RS-GRAPPLE-BUCKET-01;Ковши;Ковш с прижимом;Цена указана с НДС.;"Грузоподъёмность, кг — 3000
 Ширина ковша, мм — 2450
 Объём ковша, м³ — 2,5
 Максимальное раскрытие, мм — 1800
-Масса, кг — 1050";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grapple-bucket-01.jpg;RS-GRAPPLE-BUCKET;Объём:2,5 м³
-RS-GRAPPLE-BUCKET-02;RS-GRAPPLE-BUCKET-02;ROSTSILA;Ковши;Ковш с прижимом;550000;Цена указана с НДС.;"Грузоподъёмность, кг — 5000
+Масса, кг — 1050";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grapple-bucket-01.jpg;490000;Объём:2,5 м³;781601201;781601200
+;ROSTSILA;RS-GRAPPLE-BUCKET-02;Ковши;Ковш с прижимом;Цена указана с НДС.;"Грузоподъёмность, кг — 5000
 Ширина ковша, мм — 3000
 Объём ковша, м³ — 3
 Максимальное раскрытие, мм — 2000
-Масса, кг — 1200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grapple-bucket-01.jpg;RS-GRAPPLE-BUCKET;Объём:3 м³
-RS-MIXER-01;RS-MIXER-01;ROSTSILA;Ковши;Ковш бетоносмесительный;400000;Цена указана с НДС.;"Объём, л — 600
+Масса, кг — 1200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/grapple-bucket-01.jpg;550000;Объём:3 м³;781601202;781601200
+;ROSTSILA;RS-MIXER-01;Ковши;Ковш бетоносмесительный;Цена указана с НДС.;"Объём, л — 600
 Ширина чаши, мм — 1800
 Номинальное давление гидросистемы, бар — 160
 Номинальный гидравлический поток, л/мин — 55÷75
 Максимальная масса раствора, кг — 950
-Масса, кг — 600";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/mixer-01.jpg;;
-RS-PALLET-FORK;RS-PALLET-FORK;ROSTSILA;Вилы;Палетные вилы;95000;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
+Масса, кг — 600";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/mixer-01.jpg;400000;;781601300;
+;ROSTSILA;RS-PALLET-FORK;Вилы;Палетные вилы;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
 Ширина каретки, мм — 1200
 Тип защиты — съёмная
 Длина клыков, мм — 1200
 
 Характеристики по исполнениям
 RS-PALLET-FORK-01 · Грузоподъёмность, кг — 2000, Класс каретки — 2А, Масса, кг — 250
-RS-PALLET-FORK-02 · Грузоподъёмность, кг — 3000, Класс каретки — 3А, Масса, кг — 330";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-02.jpg;;
-RS-PALLET-FORK-01;RS-PALLET-FORK-01;ROSTSILA;Вилы;Палетные вилы;95000;Цена указана с НДС.;"Грузоподъёмность, кг — 2000
+RS-PALLET-FORK-02 · Грузоподъёмность, кг — 3000, Класс каретки — 3А, Масса, кг — 330";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-02.jpg;95000;;781601400;
+;ROSTSILA;RS-PALLET-FORK-01;Вилы;Палетные вилы;Цена указана с НДС.;"Грузоподъёмность, кг — 2000
 Класс каретки — 2А
 Ширина каретки, мм — 1200
 Тип защиты — съёмная
 Длина клыков, мм — 1200
-Масса, кг — 250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-02.jpg;RS-PALLET-FORK;Грузоподъёмность:2000 кг
-RS-PALLET-FORK-02;RS-PALLET-FORK-02;ROSTSILA;Вилы;Палетные вилы;130000;Цена указана с НДС.;"Грузоподъёмность, кг — 3000
+Масса, кг — 250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-02.jpg;95000;Грузоподъёмность:2000 кг;781601401;781601400
+;ROSTSILA;RS-PALLET-FORK-02;Вилы;Палетные вилы;Цена указана с НДС.;"Грузоподъёмность, кг — 3000
 Класс каретки — 3А
 Ширина каретки, мм — 1200
 Тип защиты — съёмная
 Длина клыков, мм — 1200
-Масса, кг — 330";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-02.jpg;RS-PALLET-FORK;Грузоподъёмность:3000 кг
-RS-BALE-FORK;RS-BALE-FORK;ROSTSILA;Вилы;Вилы для тюков;125000;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
+Масса, кг — 330";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/pallet-fork-02.jpg;130000;Грузоподъёмность:3000 кг;781601402;781601400
+;ROSTSILA;RS-BALE-FORK;Вилы;Вилы для тюков;Цены указаны с НДС. Выберите исполнение.;"Общие характеристики
 Грузоподъёмность, кг — до 3000
 Высота, мм — 900
 
@@ -311,74 +311,74 @@ RS-BALE-FORK;RS-BALE-FORK;ROSTSILA;Вилы;Вилы для тюков;125000;Ц
 RS-BALE-FORK-01 · Ширина, мм — 1800, Длина, мм — 1000, Кол-во штырей, шт — 4, Масса, кг — 250
 RS-BALE-FORK-02 · Ширина, мм — 2000, Длина, мм — 1200, Кол-во штырей, шт — 4, Масса, кг — 290
 RS-BALE-FORK-03 · Ширина, мм — 2200, Длина, мм — 1400, Кол-во штырей, шт — 6, Масса, кг — 350
-RS-BALE-FORK-04 · Ширина, мм — 2400, Длина, мм — 1400, Кол-во штырей, шт — 6, Масса, кг — 400";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;;
-RS-BALE-FORK-01;RS-BALE-FORK-01;ROSTSILA;Вилы;Вилы для тюков;125000;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
+RS-BALE-FORK-04 · Ширина, мм — 2400, Длина, мм — 1400, Кол-во штырей, шт — 6, Масса, кг — 400";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;125000;;781601500;
+;ROSTSILA;RS-BALE-FORK-01;Вилы;Вилы для тюков;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
 Ширина, мм — 1800
 Длина, мм — 1000
 Кол-во штырей, шт — 4
 Высота, мм — 900
-Масса, кг — 250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;RS-BALE-FORK;Ширина:1800 мм
-RS-BALE-FORK-02;RS-BALE-FORK-02;ROSTSILA;Вилы;Вилы для тюков;140000;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
+Масса, кг — 250";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;125000;Ширина:1800 мм;781601501;781601500
+;ROSTSILA;RS-BALE-FORK-02;Вилы;Вилы для тюков;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
 Ширина, мм — 2000
 Длина, мм — 1200
 Кол-во штырей, шт — 4
 Высота, мм — 900
-Масса, кг — 290";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;RS-BALE-FORK;Ширина:2000 мм
-RS-BALE-FORK-03;RS-BALE-FORK-03;ROSTSILA;Вилы;Вилы для тюков;160000;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
+Масса, кг — 290";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;140000;Ширина:2000 мм;781601502;781601500
+;ROSTSILA;RS-BALE-FORK-03;Вилы;Вилы для тюков;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
 Ширина, мм — 2200
 Длина, мм — 1400
 Кол-во штырей, шт — 6
 Высота, мм — 900
-Масса, кг — 350";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;RS-BALE-FORK;Ширина:2200 мм
-RS-BALE-FORK-04;RS-BALE-FORK-04;ROSTSILA;Вилы;Вилы для тюков;180000;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
+Масса, кг — 350";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;160000;Ширина:2200 мм;781601503;781601500
+;ROSTSILA;RS-BALE-FORK-04;Вилы;Вилы для тюков;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
 Ширина, мм — 2400
 Длина, мм — 1400
 Кол-во штырей, шт — 6
 Высота, мм — 900
-Масса, кг — 400";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;RS-BALE-FORK;Ширина:2400 мм
-RS-SILAGE-FORK-01;RS-SILAGE-FORK-01;ROSTSILA;Вилы;Вилы силосные;490000;Цена указана с НДС.;"Грузоподъёмность, кг — до 5000
+Масса, кг — 400";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-fork-02.jpg;180000;Ширина:2400 мм;781601504;781601500
+;ROSTSILA;RS-SILAGE-FORK-01;Вилы;Вилы силосные;Цена указана с НДС.;"Грузоподъёмность, кг — до 5000
 Ширина, мм — 3000÷4500
 Длина, мм — 1095
 Кол-во штырей, шт — 15÷20
 Высота, мм — 1550
-Масса, кг — 1100";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/silage-fork-01.jpg;;
-RS-HAY-FORK-01;RS-HAY-FORK-01;ROSTSILA;Вилы;Вилы с прижимом для сена;235000;Цена от 235 000 ₽, с НДС.;"Ширина, мм — 1800-2400
+Масса, кг — 1100";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/silage-fork-01.jpg;490000;;781601600;
+;ROSTSILA;RS-HAY-FORK-01;Вилы;Вилы с прижимом для сена;Цена от 235 000 ₽, с НДС.;"Ширина, мм — 1800-2400
 Кол-во зубьев, шт — 9/9
 Максимальная грузоподъёмность, кг — 1500
-Масса, кг — 380";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hay-fork-01.jpg;;
-RS-BALE-GRAB-01;RS-BALE-GRAB-01;ROSTSILA;Захваты;Захват для тюков;250000;Цена указана с НДС.;"Максимальный диаметр тюка, мм — 1750
+Масса, кг — 380";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hay-fork-01.jpg;235000;;781601700;
+;ROSTSILA;RS-BALE-GRAB-01;Захваты;Захват для тюков;Цена указана с НДС.;"Максимальный диаметр тюка, мм — 1750
 Минимальный диаметр тюка, мм — 900
 Максимальное раскрытие, мм — 2100
 Максимальная грузоподъёмность, кг — 900
-Масса, кг — 420";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-grab-02.jpg;;
-RS-HOOK;RS-HOOK;ROSTSILA;Подъёмное оборудование;Крюковой подвес;110000;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
+Масса, кг — 420";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-grab-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/bale-grab-02.jpg;250000;;781601800;
+;ROSTSILA;RS-HOOK;Подъёмное оборудование;Крюковой подвес;Цены указаны с НДС. Выберите исполнение.;"Характеристики по исполнениям
 RS-HOOK-01 · Длина стрелы, мм — 700, Грузоподъёмность на минимальном вылете, кг — 3000, Грузоподъёмность на максимальном вылете, кг — 3000, Масса, кг — 160
 RS-HOOK-02 · Длина стрелы, мм — 1200, Грузоподъёмность на минимальном вылете, кг — 3000, Грузоподъёмность на максимальном вылете, кг — 1500, Масса, кг — 200
-RS-HOOK-03 · Длина стрелы, мм — 700, Грузоподъёмность на минимальном вылете, кг — 5000, Грузоподъёмность на максимальном вылете, кг — 5000, Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;;
-RS-HOOK-01;RS-HOOK-01;ROSTSILA;Подъёмное оборудование;Крюковой подвес;110000;Цена указана с НДС.;"Длина стрелы, мм — 700
+RS-HOOK-03 · Длина стрелы, мм — 700, Грузоподъёмность на минимальном вылете, кг — 5000, Грузоподъёмность на максимальном вылете, кг — 5000, Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;110000;;781601900;
+;ROSTSILA;RS-HOOK-01;Подъёмное оборудование;Крюковой подвес;Цена указана с НДС.;"Длина стрелы, мм — 700
 Грузоподъёмность на минимальном вылете, кг — 3000
 Грузоподъёмность на максимальном вылете, кг — 3000
-Масса, кг — 160";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;RS-HOOK;"Длина стрелы:700 мм; Подъём на макс. вылете:3000 кг"
-RS-HOOK-02;RS-HOOK-02;ROSTSILA;Подъёмное оборудование;Крюковой подвес;130000;Цена указана с НДС.;"Длина стрелы, мм — 1200
+Масса, кг — 160";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;110000;"Длина стрелы:700 мм; Подъём на макс. вылете:3000 кг";781601901;781601900
+;ROSTSILA;RS-HOOK-02;Подъёмное оборудование;Крюковой подвес;Цена указана с НДС.;"Длина стрелы, мм — 1200
 Грузоподъёмность на минимальном вылете, кг — 3000
 Грузоподъёмность на максимальном вылете, кг — 1500
-Масса, кг — 200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;RS-HOOK;"Длина стрелы:1200 мм; Подъём на макс. вылете:1500 кг"
-RS-HOOK-03;RS-HOOK-03;ROSTSILA;Подъёмное оборудование;Крюковой подвес;170000;Цена указана с НДС.;"Длина стрелы, мм — 700
+Масса, кг — 200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;130000;"Длина стрелы:1200 мм; Подъём на макс. вылете:1500 кг";781601902;781601900
+;ROSTSILA;RS-HOOK-03;Подъёмное оборудование;Крюковой подвес;Цена указана с НДС.;"Длина стрелы, мм — 700
 Грузоподъёмность на минимальном вылете, кг — 5000
 Грузоподъёмность на максимальном вылете, кг — 5000
-Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;RS-HOOK;"Длина стрелы:700 мм; Подъём на макс. вылете:5000 кг"
-RS-PLATFORM-01;RS-PLATFORM-01;ROSTSILA;Подъёмное оборудование;Грузовая платформа;130000;Цена указана с НДС.;"Внутренний размер площадки Д х Ш, мм — 2000 х 1000
+Масса, кг — 260";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-01.jpg https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/hook-02.jpg;170000;"Длина стрелы:700 мм; Подъём на макс. вылете:5000 кг";781601903;781601900
+;ROSTSILA;RS-PLATFORM-01;Подъёмное оборудование;Грузовая платформа;Цена указана с НДС.;"Внутренний размер площадки Д х Ш, мм — 2000 х 1000
 Грузоподъёмность, кг — 300
-Масса, кг — 380";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/platform-01.jpg;;
-RS-BIG-BAG-TRANSPORT-01;RS-BIG-BAG-TRANSPORT-01;ROSTSILA;Захваты;Захват для транспортировки биг-бэгов;160000;Цена указана с НДС.;"Грузоподъёмность, кг — 1500
+Масса, кг — 380";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/platform-01.jpg;130000;;781602000;
+;ROSTSILA;RS-BIG-BAG-TRANSPORT-01;Захваты;Захват для транспортировки биг-бэгов;Цена указана с НДС.;"Грузоподъёмность, кг — 1500
 Объём Биг-бэга, л — 1500
 Высота, мм — 1470
 Кол-во крюков, шт — 1
 Максимальный диаметр Биг-бэга, мм — 1200
-Масса, кг — 200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-transport-01.jpg;;
-RS-BIG-BAG-GRAB-01;RS-BIG-BAG-GRAB-01;ROSTSILA;Захваты;Захват для биг-бэгов;245000;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
+Масса, кг — 200";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-transport-01.jpg;160000;;781602100;
+;ROSTSILA;RS-BIG-BAG-GRAB-01;Захваты;Захват для биг-бэгов;Цена указана с НДС.;"Грузоподъёмность, кг — до 3000
 Ширина, мм — 2350
 Кол-во крюков, шт — 3
 Вынос крюка, мм — 770
 Расстояние между крюками, мм — 1050
-Масса, кг — 490";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-grab-01.jpg;;
+Масса, кг — 490";https://raw.githubusercontent.com/yask1chw/testtest/main/rostsila/photos/big-bag-grab-01.jpg;245000;;781602200;
