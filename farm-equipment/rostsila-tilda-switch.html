@@ -1,462 +1,103 @@
 <style>
-html:not([data-rs-catalog="farms"]) .uc-catalog-2,
-html[data-rs-catalog="farms"] .uc-catalog-1 {
-  display: none !important;
-}
-html:not([data-rs-catalog="farms"]) :is(.uc-hero-2, .uc-rs-farms),
-html[data-rs-catalog="farms"] :is(.uc-hero-1, .uc-rs-attachments) {
-  display: none !important;
-}
-
 html[data-rs-catalog="farms"] {
-  --rs-theme-accent: #287044;
-  --rs-theme-tone: #205338;
-  --rs-theme-deep: #142e23;
-  --rs-theme-paper: #f3f8f3;
-  --rs-theme-soft: #e6f2e7;
-  --rs-theme-line: #cbded0;
-  background-color: var(--rs-theme-paper);
-
-  & #allrecords,
-  & #allrecords :is(.uc-catalog-2, .uc-theme-light, .rs-catalog, .rs-faq),
-  & #allrecords .uc-theme-light :is(.t396__artboard, .t396__carrier) {
-    background-color: var(--rs-theme-paper) !important;
-  }
-
-  & #allrecords :is(.rs-facts, .rs-company, .rs-alt) {
-    background-color: var(--rs-theme-soft) !important;
-    border-color: var(--rs-theme-line) !important;
-  }
-
-  & #allrecords :is(.uc-theme-dark, .rs-hero, .rs-order, .rs-footer),
-  & #allrecords .uc-theme-dark :is(.t396__artboard, .t396__carrier) {
-    background-color: var(--rs-theme-deep) !important;
-  }
-
-  & #allrecords .rs-hero-inner::after {
-    background: linear-gradient(90deg, #142e23 25%, #142e23eb 42%, #142e2340 64%, transparent 78%) !important;
-  }
-
-  & #rostsila-site .rs-hero h1 span,
-  & #rostsila-site .rs-quote-copy .rs-link {
-    color: #a7dbad !important;
-  }
-
-  & #allrecords :is(.t-btn, .t-btnflex, .rs-blue) {
-    background-color: var(--rs-theme-accent) !important;
-    border-color: var(--rs-theme-accent) !important;
-    color: #fff !important;
-  }
-
-  & #allrecords :is(.t-btn, .t-btnflex) .t-btnflex__text {
-    color: inherit !important;
-  }
-
-  & #allrecords :is(.t-catalog__card__btn, .t-store__card__btn,
-                   .t-catalog__load-more-btn, .t-store__load-more-btn,
-                   .rs-product-button, .rs-outline, .rs-bright) {
-    background-color: var(--rs-theme-soft) !important;
-    border-color: var(--rs-theme-line) !important;
-    color: var(--rs-theme-tone) !important;
-  }
-
-  & #allrecords :is(.t-catalog__parts-current, .t-store__parts-current,
-                   .js-catalog-parts-switcher.t-active, .js-store-parts-switcher.t-active,
-                   .rs-filters button[aria-pressed="true"]),
-  & #allrecords :is(.t-catalog__parts-current, .t-store__parts-current) * {
-    background-color: var(--rs-theme-tone) !important;
-    border-color: var(--rs-theme-tone) !important;
-    color: #fff !important;
-  }
-
-  & #allrecords .uc-catalog-2 :is(input, select,
-       .t-catalog__filter__custom-sel, .t-store__filter__custom-sel,
-       .t-catalog__parts-switch-btn, .t-store__parts-switch-btn) {
-    border-color: var(--rs-theme-line) !important;
-  }
-
-  & #allrecords :is(.rs-link, .rs-product-group,
-       .t-catalog__filter__reset, .t-store__filter__reset),
-  & #rostsila-site .rs-facts strong {
-    color: var(--rs-theme-tone) !important;
-  }
-
-  @media (max-width: 650px) {
-    & #allrecords .rs-hero-inner::after {
-      background: linear-gradient(180deg, #142e23, #142e2300 55%) !important;
-    }
-  }
+  filter: var(--rs-farm-filter, url("#rs-blue-to-green")) !important;
 }
-
-html[data-rs-catalog="farms"] :is(.uc-rs-accent, .uc-rs-accent .tn-atom) {
-  color: var(--rs-theme-tone) !important;
+html:not([data-rs-catalog="farms"]) :is(.uc-catalog-2, .uc-hero-2, .uc-rs-farms),
+html[data-rs-catalog="farms"] :is(.uc-catalog-1, .uc-hero-1, .uc-rs-attachments),
+html:has(#rs-catalog-switch) :is(.btn-naves, .btn-ferma) {
+  display: none !important;
 }
-
-html[data-rs-catalog="farms"] :is(.uc-rs-button, .uc-rs-button .tn-atom) {
-  background-color: var(--rs-theme-accent) !important;
-  border-color: var(--rs-theme-accent) !important;
-  color: #fff !important;
-}
-
-#allrecords .rs-switchbar {
-  --rs-switch-paper: #e7eef9;
-  --rs-switch-line: #cad7ed;
-  --rs-switch-ink: #15396b;
+#rs-catalog-switch {
   box-sizing: border-box;
-  background: var(--rs-switch-paper);
+  background: #e7eef9;
   padding: 10px clamp(16px, 3vw, 48px);
   display: flex;
   justify-content: flex-end;
 }
-
-html[data-rs-catalog="farms"] #allrecords .rs-switchbar {
-  --rs-switch-paper: #e6f2e7;
-  --rs-switch-ink: #205338;
-  --rs-switch-line: #cbded0;
-}
-
-.rs-switchbar__track {
+#rs-catalog-switch > div {
   display: flex;
   gap: 4px;
   max-width: 100%;
   padding: 4px;
-  border: 1px solid var(--rs-switch-line);
+  border: 1px solid #cad7ed;
   border-radius: 999px;
   background: #fff;
 }
-
-#allrecords .rs-switchbar a.rs-switchbar__link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+#rs-catalog-switch button {
+  appearance: none;
+  border: 0;
   padding: 9px 16px;
   border-radius: 999px;
   text-align: center;
   font: 700 14px/1.2 Manrope, Arial, sans-serif;
-  color: var(--rs-switch-ink) !important;
-  text-decoration: none !important;
-  box-shadow: none !important;
+  color: #15396b;
   background: transparent;
-  transition: background-color 140ms ease, color 140ms ease;
+  cursor: pointer;
 }
-
-#allrecords .rs-switchbar a.rs-switchbar__link:hover {
-  background: var(--rs-switch-paper);
-}
-#allrecords .rs-switchbar a.rs-switchbar__link[aria-current="true"] {
-  background: var(--rs-switch-ink);
-  color: #fff !important;
-}
-#allrecords .rs-switchbar__link:focus-visible {
-  outline: 2px solid var(--rs-switch-ink);
-  outline-offset: 2px;
-}
-
-html:has(.rs-switchbar) :is(.btn-naves, .btn-ferma):not(.rs-switchbar__link) {
-  display: none !important;
-}
-
+#rs-catalog-switch button:hover { background: #e7eef9; }
+#rs-catalog-switch button[aria-pressed="true"] { background: #15396b; color: #fff; }
+#rs-catalog-switch button:focus-visible { outline: 2px solid #15396b; outline-offset: 2px; }
 @media (max-width: 560px) {
-  #allrecords .rs-switchbar__track { width: 100%; }
-  #allrecords .rs-switchbar a.rs-switchbar__link { flex: 1; padding-inline: 8px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  #allrecords .rs-switchbar a.rs-switchbar__link { transition: none; }
+  #rs-catalog-switch > div { width: 100%; }
+  #rs-catalog-switch button { flex: 1; padding-inline: 8px; }
 }
 </style>
 
-<nav class="rs-switchbar" aria-label="Направление каталога">
-  <div class="rs-switchbar__track">
-    <a class="rs-switchbar__link" href="#rs-attachments" aria-current="true">Навесное оборудование</a>
-    <a class="rs-switchbar__link" href="#rs-farms">Оборудование для ферм</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true"
+     style="position:absolute;pointer-events:none">
+  <defs>
+    <!-- Derive a mask from B - max(R,G), then tint only those pixels. -->
+    <filter id="rs-blue-to-green" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" result="aboveRed" type="matrix"
+        values="-24 0 24 0 0  -24 0 24 0 0  -24 0 24 0 0  0 0 0 0 1"/>
+      <feColorMatrix in="SourceGraphic" result="aboveGreen" type="matrix"
+        values="0 -24 24 0 0  0 -24 24 0 0  0 -24 24 0 0  0 0 0 0 1"/>
+      <feBlend in="aboveRed" in2="aboveGreen" mode="darken" result="blue"/>
+      <feColorMatrix in="blue" result="mask" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0"/>
+      <feColorMatrix in="SourceGraphic" type="hueRotate" values="-78" result="tinted"/>
+      <feComposite in="tinted" in2="mask" operator="in" result="green"/>
+      <feComposite in="SourceGraphic" in2="mask" operator="out" result="original"/>
+      <feComposite in="green" in2="original" operator="arithmetic" k2="1" k3="1"/>
+    </filter>
+  </defs>
+</svg>
+
+<nav id="rs-catalog-switch" aria-label="Направление каталога">
+  <div>
+    <button type="button" data-rs-mode="attachments" aria-pressed="true">Навесное оборудование</button>
+    <button type="button" data-rs-mode="farms" aria-pressed="false">Оборудование для ферм</button>
   </div>
 </nav>
 
 <script>
 (() => {
   const root = document.documentElement;
-  const switches = 'a[href="#rs-attachments"], a[href="#rs-farms"]';
+  const switcher = document.getElementById('rs-catalog-switch');
+  if (!switcher || switcher.dataset.ready) return;
+  switcher.dataset.ready = '1';
+  const filterURL = new URL(location.href);
+  filterURL.hash = 'rs-blue-to-green';
+  root.style.setProperty('--rs-farm-filter', 'url(' + JSON.stringify(filterURL.href) + ')');
+
+  const buttons = switcher.querySelectorAll('button[data-rs-mode]');
   root.dataset.rsCatalog = 'attachments';
+  let refresh;
 
-  function markMenu() {
-    const active = root.dataset.rsCatalog === 'farms' ? '#rs-farms' : '#rs-attachments';
-    for (const link of document.querySelectorAll(switches)) {
-      if (link.hash === active) link.setAttribute('aria-current', 'true');
-      else link.removeAttribute('aria-current');
+  switcher.addEventListener('click', event => {
+    const button = event.target.closest('button[data-rs-mode]');
+    if (!button) return;
+    const mode = button.dataset.rsMode;
+    if (mode === root.dataset.rsCatalog) return;
+
+    root.dataset.rsCatalog = mode;
+    for (const choice of buttons) {
+      choice.setAttribute('aria-pressed', String(choice === button));
     }
-  }
-
-  let imageRefresh;
-  document.addEventListener('click', event => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const link = event.target.closest?.(switches);
-    if (!link) return;
-
-    event.preventDefault();
-    event.stopPropagation();
-    const next = link.hash === '#rs-farms' ? 'farms' : 'attachments';
-    if (root.dataset.rsCatalog === next) return;
-
-    root.dataset.rsCatalog = next;
-    markMenu();
-    clearTimeout(imageRefresh);
-    imageRefresh = setTimeout(() => {
+    cancelAnimationFrame(refresh);
+    refresh = requestAnimationFrame(() => {
       if (typeof window.t_lazyload_update === 'function') window.t_lazyload_update();
-    }, 170);
-  }, true);
-})();
-</script>
-<script>
-(() => {
-  const root = document.documentElement;
-  if (root.dataset.rsFullPalette) return;
-  root.dataset.rsFullPalette = '1';
-
-  const ctx = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
-  if (!ctx) return;
-  ctx.canvas.width = ctx.canvas.height = 1;
-
-  const cache = new Map();
-  const authored = new Map();
-  const fallback = new Map();
-  const icons = new Map();
-  const properties = [
-    'color', 'background-color', 'background-image', 'border-top-color',
-    'border-right-color', 'border-bottom-color', 'border-left-color',
-    'outline-color', 'box-shadow', 'text-shadow', 'fill', 'stroke',
-    'accent-color', 'text-decoration-color', 'stop-color'
-  ];
-  const colorToken = /(url\(\s*(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[^)]*)\)|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|#[0-9a-f]{8}\b|#[0-9a-f]{6}\b|#[0-9a-f]{4}\b|#[0-9a-f]{3}\b|\b(?:rgba?|hsla?|hwb|oklch|oklab|lch|lab|color)\([^()]*\)|(?<![\w-])(?:blue|navy|darkblue|mediumblue|royalblue|cornflowerblue|steelblue|midnightblue|lightskyblue|deepskyblue|dodgerblue|cadetblue|skyblue|lightblue|powderblue|aliceblue|slateblue|blueviolet|cyan)(?![\w-])/gi;
-
-  function green(token) {
-    if (cache.has(token)) return cache.get(token);
-
-    ctx.clearRect(0, 0, 1, 1);
-    ctx.fillStyle = '#010203';
-    ctx.fillStyle = token;
-    ctx.fillRect(0, 0, 1, 1);
-
-    const pixel = ctx.getImageData(0, 0, 1, 1).data;
-    const r = pixel[0] / 255, g = pixel[1] / 255, b = pixel[2] / 255;
-    const max = Math.max(r, g, b), min = Math.min(r, g, b);
-    const delta = max - min, light = (max + min) / 2;
-    const saturation = delta ? delta / (1 - Math.abs(2 * light - 1)) : 0;
-    let value = token;
-
-    if (delta && pixel[3]) {
-      const hue = 60 * (max === r ? (g - b) / delta :
-        max === g ? (b - r) / delta + 2 : (r - g) / delta + 4);
-      const degrees = (hue + 360) % 360;
-      if (degrees >= 188 && degrees <= 270 && saturation >= .12) {
-        const newHue = 145 + (degrees - 224) * .22;
-        const newLight = light < .76 && saturation > .28 ? Math.max(0, light - .045) : light;
-        value = `hsl(${newHue.toFixed(1)} ${(saturation * 78).toFixed(1)}% ${(newLight * 100).toFixed(1)}% / ${(pixel[3] / 255).toFixed(3)})`;
-      }
-    }
-    cache.set(token, value);
-    return value;
-  }
-
-  const values = new Map();
-  function recolor(value) {
-    if (values.has(value)) return values.get(value);
-    const next = value.replace(colorToken, (token, protectedText) => protectedText ? token : green(token));
-    if (values.size >= 4096) values.clear();
-    values.set(value, next);
-    return next;
-  }
-
-  function write(map, style, property, next, force) {
-    const value = style.getPropertyValue(property);
-    const priority = style.getPropertyPriority(property);
-    style.setProperty(property, next, force ? 'important' : priority);
-    const applied = style.getPropertyValue(property);
-    if (applied === value && style.getPropertyPriority(property) === priority) return;
-    if (!map.has(style)) map.set(style, new Map());
-    map.get(style).set(property, {
-      value, priority, applied, appliedPriority: style.getPropertyPriority(property)
     });
-  }
-
-  function restore(map) {
-    for (const [style, entries] of map) {
-      for (const [property, saved] of entries) {
-        if (style.getPropertyValue(property) !== saved.applied ||
-            style.getPropertyPriority(property) !== saved.appliedPriority) continue;
-        if (saved.value) style.setProperty(property, saved.value, saved.priority);
-        else style.removeProperty(property);
-      }
-    }
-    map.clear();
-  }
-
-  function paintStyle(style) {
-    for (const property of Array.from(style)) {
-      if (!/^(--|color$)|color|background|border|outline|shadow|fill|stroke/i.test(property)) continue;
-      const value = style.getPropertyValue(property);
-      const previous = authored.get(style)?.get(property);
-      if (previous?.applied === value &&
-          previous.appliedPriority === style.getPropertyPriority(property)) continue;
-      const next = recolor(value);
-      if (next !== value) write(authored, style, property, next, false);
-    }
-  }
-
-  function* sheetStyles(sheet) {
-    let rules;
-    try { rules = sheet.cssRules; } catch { return; }
-    if (rules) yield* ruleStyles(rules);
-  }
-
-  function* ruleStyles(rules) {
-    for (const rule of rules) {
-      if (rule.style) yield rule.style;
-      if (rule.cssRules) yield* ruleStyles(rule.cssRules);
-      if (rule.styleSheet) yield* sheetStyles(rule.styleSheet);
-    }
-  }
-
-  function paintIcon(icon) {
-    if (icon.namespaceURI !== 'http://www.w3.org/2000/svg') return;
-    for (const name of ['fill', 'stroke', 'stop-color']) {
-      const value = icon.getAttribute(name);
-      if (!value) continue;
-      if (icons.get(icon)?.get(name)?.applied === value) continue;
-      const next = recolor(value);
-      if (next === value) continue;
-      if (!icons.has(icon)) icons.set(icon, new Map());
-      icons.get(icon).set(name, {value, applied: next});
-      icon.setAttribute(name, next);
-    }
-  }
-
-  function* allStyles() {
-    for (const sheet of document.styleSheets) yield* sheetStyles(sheet);
-  }
-
-  function* elements(anchor) {
-    if (anchor.nodeType !== Node.ELEMENT_NODE || !anchor.isConnected) return;
-    if (anchor.matches('script, style, link, meta, source, template')) return;
-    yield anchor;
-    const walker = document.createTreeWalker(anchor, NodeFilter.SHOW_ELEMENT, {
-      acceptNode: node => node.matches('script, style, link, meta, source, template')
-        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
-    });
-    for (let node = walker.nextNode(); node; node = walker.nextNode()) yield node;
-  }
-
-  function scan(nodes) {
-    const pending = [];
-    for (const node of nodes) {
-      if (!node.isConnected || !node.style) continue;
-      if (node.hasAttribute('style')) paintStyle(node.style);
-      paintIcon(node);
-    }
-    for (const node of nodes) {
-      if (!node.isConnected || !node.style) continue;
-      const computed = getComputedStyle(node);
-      for (const property of properties) {
-        const current = computed.getPropertyValue(property);
-        const next = recolor(current);
-        if (next !== current) pending.push([node.style, property, next]);
-      }
-    }
-    for (const args of pending) write(fallback, ...args, true);
-  }
-
-  let mode;
-  let frame = null;
-  let stylesheetIterator = null;
-  let elementIterator = null;
-  const additions = new Set();
-
-  function schedule() {
-    if (frame === null) frame = requestAnimationFrame(work);
-  }
-
-  function restart() {
-    restore(fallback);
-    stylesheetIterator = allStyles();
-    elementIterator = elements(root);
-    additions.clear();
-    schedule();
-  }
-
-  function work() {
-    frame = null;
-    if (root.dataset.rsCatalog !== 'farms') return;
-
-    const start = performance.now();
-    while (stylesheetIterator && performance.now() - start < 6) {
-      const current = stylesheetIterator.next();
-      if (current.done) stylesheetIterator = null;
-      else paintStyle(current.value);
-    }
-
-    if (!stylesheetIterator && performance.now() - start < 6) {
-      const batch = [];
-      while (batch.length < 45 && performance.now() - start < 6) {
-        if (!elementIterator) {
-          const anchor = additions.values().next().value;
-          if (!anchor) break;
-          additions.delete(anchor);
-          elementIterator = elements(anchor);
-        }
-        const current = elementIterator.next();
-        if (current.done) elementIterator = null;
-        else batch.push(current.value);
-      }
-      if (batch.length) scan(batch);
-    }
-
-    if (stylesheetIterator || elementIterator || additions.size) schedule();
-  }
-
-  function changeMode() {
-    const next = root.dataset.rsCatalog;
-    if (mode === next) return;
-    mode = next;
-    if (next === 'farms') {
-      restart();
-      return;
-    }
-    if (frame !== null) cancelAnimationFrame(frame);
-    frame = null;
-    stylesheetIterator = elementIterator = null;
-    additions.clear();
-    restore(fallback);
-    restore(authored);
-    for (const [icon, entries] of icons) {
-      for (const [name, saved] of entries) {
-        if (icon.getAttribute(name) === saved.applied) icon.setAttribute(name, saved.value);
-      }
-    }
-    icons.clear();
-  }
-
-  const observer = new MutationObserver(records => {
-    changeMode();
-    if (mode !== 'farms') return;
-    for (const record of records) {
-      if (record.type === 'attributes') continue;
-      if (record.target.nodeName === 'STYLE') {
-        stylesheetIterator = allStyles();
-        schedule();
-        continue;
-      }
-      for (const node of record.addedNodes) {
-        if (node.nodeType !== Node.ELEMENT_NODE) continue;
-        if (node.matches('style') || node.querySelector('style')) stylesheetIterator = allStyles();
-        additions.add(node);
-        schedule();
-      }
-    }
   });
-  observer.observe(root, {attributes: true, attributeFilter: ['data-rs-catalog'], childList: true, subtree: true});
-
-  window.addEventListener('load', event => {
-    if (mode === 'farms' && event.target.matches?.('link[rel~="stylesheet"]')) restart();
-  }, true);
-  changeMode();
 })();
 </script>
