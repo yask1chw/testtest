@@ -206,3 +206,257 @@ html:has(.rs-switchbar) :is(.btn-naves, .btn-ferma):not(.rs-switchbar__link) {
   }, true);
 })();
 </script>
+<script>
+(() => {
+  const root = document.documentElement;
+  if (root.dataset.rsFullPalette) return;
+  root.dataset.rsFullPalette = '1';
+
+  const ctx = document.createElement('canvas').getContext('2d', {willReadFrequently: true});
+  if (!ctx) return;
+  ctx.canvas.width = ctx.canvas.height = 1;
+
+  const cache = new Map();
+  const authored = new Map();
+  const fallback = new Map();
+  const icons = new Map();
+  const properties = [
+    'color', 'background-color', 'background-image', 'border-top-color',
+    'border-right-color', 'border-bottom-color', 'border-left-color',
+    'outline-color', 'box-shadow', 'text-shadow', 'fill', 'stroke',
+    'accent-color', 'text-decoration-color', 'stop-color'
+  ];
+  const colorToken = /(url\(\s*(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[^)]*)\)|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|#[0-9a-f]{8}\b|#[0-9a-f]{6}\b|#[0-9a-f]{4}\b|#[0-9a-f]{3}\b|\b(?:rgba?|hsla?|hwb|oklch|oklab|lch|lab|color)\([^()]*\)|(?<![\w-])(?:blue|navy|darkblue|mediumblue|royalblue|cornflowerblue|steelblue|midnightblue|lightskyblue|deepskyblue|dodgerblue|cadetblue|skyblue|lightblue|powderblue|aliceblue|slateblue|blueviolet|cyan)(?![\w-])/gi;
+
+  function green(token) {
+    if (cache.has(token)) return cache.get(token);
+
+    ctx.clearRect(0, 0, 1, 1);
+    ctx.fillStyle = '#010203';
+    ctx.fillStyle = token;
+    ctx.fillRect(0, 0, 1, 1);
+
+    const pixel = ctx.getImageData(0, 0, 1, 1).data;
+    const r = pixel[0] / 255, g = pixel[1] / 255, b = pixel[2] / 255;
+    const max = Math.max(r, g, b), min = Math.min(r, g, b);
+    const delta = max - min, light = (max + min) / 2;
+    const saturation = delta ? delta / (1 - Math.abs(2 * light - 1)) : 0;
+    let value = token;
+
+    if (delta && pixel[3]) {
+      const hue = 60 * (max === r ? (g - b) / delta :
+        max === g ? (b - r) / delta + 2 : (r - g) / delta + 4);
+      const degrees = (hue + 360) % 360;
+      if (degrees >= 188 && degrees <= 270 && saturation >= .12) {
+        const newHue = 145 + (degrees - 224) * .22;
+        const newLight = light < .76 && saturation > .28 ? Math.max(0, light - .045) : light;
+        value = `hsl(${newHue.toFixed(1)} ${(saturation * 78).toFixed(1)}% ${(newLight * 100).toFixed(1)}% / ${(pixel[3] / 255).toFixed(3)})`;
+      }
+    }
+    cache.set(token, value);
+    return value;
+  }
+
+  const values = new Map();
+  function recolor(value) {
+    if (values.has(value)) return values.get(value);
+    const next = value.replace(colorToken, (token, protectedText) => protectedText ? token : green(token));
+    if (values.size >= 4096) values.clear();
+    values.set(value, next);
+    return next;
+  }
+
+  function write(map, style, property, next, force) {
+    const value = style.getPropertyValue(property);
+    const priority = style.getPropertyPriority(property);
+    style.setProperty(property, next, force ? 'important' : priority);
+    const applied = style.getPropertyValue(property);
+    if (applied === value && style.getPropertyPriority(property) === priority) return;
+    if (!map.has(style)) map.set(style, new Map());
+    map.get(style).set(property, {
+      value, priority, applied, appliedPriority: style.getPropertyPriority(property)
+    });
+  }
+
+  function restore(map) {
+    for (const [style, entries] of map) {
+      for (const [property, saved] of entries) {
+        if (style.getPropertyValue(property) !== saved.applied ||
+            style.getPropertyPriority(property) !== saved.appliedPriority) continue;
+        if (saved.value) style.setProperty(property, saved.value, saved.priority);
+        else style.removeProperty(property);
+      }
+    }
+    map.clear();
+  }
+
+  function paintStyle(style) {
+    for (const property of Array.from(style)) {
+      if (!/^(--|color$)|color|background|border|outline|shadow|fill|stroke/i.test(property)) continue;
+      const value = style.getPropertyValue(property);
+      const previous = authored.get(style)?.get(property);
+      if (previous?.applied === value &&
+          previous.appliedPriority === style.getPropertyPriority(property)) continue;
+      const next = recolor(value);
+      if (next !== value) write(authored, style, property, next, false);
+    }
+  }
+
+  function* sheetStyles(sheet) {
+    let rules;
+    try { rules = sheet.cssRules; } catch { return; }
+    if (rules) yield* ruleStyles(rules);
+  }
+
+  function* ruleStyles(rules) {
+    for (const rule of rules) {
+      if (rule.style) yield rule.style;
+      if (rule.cssRules) yield* ruleStyles(rule.cssRules);
+      if (rule.styleSheet) yield* sheetStyles(rule.styleSheet);
+    }
+  }
+
+  function paintIcon(icon) {
+    if (icon.namespaceURI !== 'http://www.w3.org/2000/svg') return;
+    for (const name of ['fill', 'stroke', 'stop-color']) {
+      const value = icon.getAttribute(name);
+      if (!value) continue;
+      if (icons.get(icon)?.get(name)?.applied === value) continue;
+      const next = recolor(value);
+      if (next === value) continue;
+      if (!icons.has(icon)) icons.set(icon, new Map());
+      icons.get(icon).set(name, {value, applied: next});
+      icon.setAttribute(name, next);
+    }
+  }
+
+  function* allStyles() {
+    for (const sheet of document.styleSheets) yield* sheetStyles(sheet);
+  }
+
+  function* elements(anchor) {
+    if (anchor.nodeType !== Node.ELEMENT_NODE || !anchor.isConnected) return;
+    if (anchor.matches('script, style, link, meta, source, template')) return;
+    yield anchor;
+    const walker = document.createTreeWalker(anchor, NodeFilter.SHOW_ELEMENT, {
+      acceptNode: node => node.matches('script, style, link, meta, source, template')
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) yield node;
+  }
+
+  function scan(nodes) {
+    const pending = [];
+    for (const node of nodes) {
+      if (!node.isConnected || !node.style) continue;
+      if (node.hasAttribute('style')) paintStyle(node.style);
+      paintIcon(node);
+    }
+    for (const node of nodes) {
+      if (!node.isConnected || !node.style) continue;
+      const computed = getComputedStyle(node);
+      for (const property of properties) {
+        const current = computed.getPropertyValue(property);
+        const next = recolor(current);
+        if (next !== current) pending.push([node.style, property, next]);
+      }
+    }
+    for (const args of pending) write(fallback, ...args, true);
+  }
+
+  let mode;
+  let frame = null;
+  let stylesheetIterator = null;
+  let elementIterator = null;
+  const additions = new Set();
+
+  function schedule() {
+    if (frame === null) frame = requestAnimationFrame(work);
+  }
+
+  function restart() {
+    restore(fallback);
+    stylesheetIterator = allStyles();
+    elementIterator = elements(root);
+    additions.clear();
+    schedule();
+  }
+
+  function work() {
+    frame = null;
+    if (root.dataset.rsCatalog !== 'farms') return;
+
+    const start = performance.now();
+    while (stylesheetIterator && performance.now() - start < 6) {
+      const current = stylesheetIterator.next();
+      if (current.done) stylesheetIterator = null;
+      else paintStyle(current.value);
+    }
+
+    if (!stylesheetIterator && performance.now() - start < 6) {
+      const batch = [];
+      while (batch.length < 45 && performance.now() - start < 6) {
+        if (!elementIterator) {
+          const anchor = additions.values().next().value;
+          if (!anchor) break;
+          additions.delete(anchor);
+          elementIterator = elements(anchor);
+        }
+        const current = elementIterator.next();
+        if (current.done) elementIterator = null;
+        else batch.push(current.value);
+      }
+      if (batch.length) scan(batch);
+    }
+
+    if (stylesheetIterator || elementIterator || additions.size) schedule();
+  }
+
+  function changeMode() {
+    const next = root.dataset.rsCatalog;
+    if (mode === next) return;
+    mode = next;
+    if (next === 'farms') {
+      restart();
+      return;
+    }
+    if (frame !== null) cancelAnimationFrame(frame);
+    frame = null;
+    stylesheetIterator = elementIterator = null;
+    additions.clear();
+    restore(fallback);
+    restore(authored);
+    for (const [icon, entries] of icons) {
+      for (const [name, saved] of entries) {
+        if (icon.getAttribute(name) === saved.applied) icon.setAttribute(name, saved.value);
+      }
+    }
+    icons.clear();
+  }
+
+  const observer = new MutationObserver(records => {
+    changeMode();
+    if (mode !== 'farms') return;
+    for (const record of records) {
+      if (record.type === 'attributes') continue;
+      if (record.target.nodeName === 'STYLE') {
+        stylesheetIterator = allStyles();
+        schedule();
+        continue;
+      }
+      for (const node of record.addedNodes) {
+        if (node.nodeType !== Node.ELEMENT_NODE) continue;
+        if (node.matches('style') || node.querySelector('style')) stylesheetIterator = allStyles();
+        additions.add(node);
+        schedule();
+      }
+    }
+  });
+  observer.observe(root, {attributes: true, attributeFilter: ['data-rs-catalog'], childList: true, subtree: true});
+
+  window.addEventListener('load', event => {
+    if (mode === 'farms' && event.target.matches?.('link[rel~="stylesheet"]')) restart();
+  }, true);
+  changeMode();
+})();
+</script>
