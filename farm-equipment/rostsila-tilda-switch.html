@@ -3,8 +3,8 @@ html:not([data-rs-catalog="farms"]) .uc-catalog-2,
 html[data-rs-catalog="farms"] .uc-catalog-1 {
   display: none !important;
 }
-html:not([data-rs-catalog="farms"]) .uc-hero-2,
-html[data-rs-catalog="farms"] .uc-hero-1 {
+html:not([data-rs-catalog="farms"]) :is(.uc-hero-2, .uc-rs-farms),
+html[data-rs-catalog="farms"] :is(.uc-hero-1, .uc-rs-attachments) {
   display: none !important;
 }
 
@@ -88,269 +88,121 @@ html[data-rs-catalog="farms"] {
   }
 }
 
-html:not([data-rs-catalog="farms"]) :is(.uc-rs-farms, .rs-farms-content),
-html[data-rs-catalog="farms"] :is(.uc-rs-attachments,
-  #rostsila-site .rs-tasks, #rostsila-site .rs-company, #rostsila-site .rs-order, #rostsila-site .rs-faq),
-html:has(.uc-hero-2) .rs-farms-hero {
-  display: none !important;
-}
-
-:is(#allrecords, #t-header) :is(.btn-naves, .btn-ferma) :is(a, .tn-atom),
-:is(#allrecords, #t-header) a:is(.btn-naves, .btn-ferma),
-:is(#allrecords, #t-header) a:is([href="#rs-attachments"], [href="#rs-farms"]) {
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px !important;
-  background-color: transparent !important;
-  color: var(--rs-theme-tone, #133a70) !important;
-  box-shadow: none !important;
-  text-decoration: none !important;
-  text-align: center;
-  font-weight: 800 !important;
-  transition: background-color 140ms ease, color 140ms ease;
-}
-
-:is(#allrecords, #t-header) a:is([href="#rs-attachments"], [href="#rs-farms"]) *,
-:is(#allrecords, #t-header) :is(.btn-naves, .btn-ferma) .tn-atom * {
-  color: inherit !important;
-  text-decoration: none !important;
-}
-
-html:not([data-rs-catalog="farms"]) :is(#allrecords, #t-header) .btn-naves :is(a, .tn-atom),
-html:not([data-rs-catalog="farms"]) :is(#allrecords, #t-header) a:is(.btn-naves, [href="#rs-attachments"]),
-html[data-rs-catalog="farms"] :is(#allrecords, #t-header) .btn-ferma :is(a, .tn-atom),
-html[data-rs-catalog="farms"] :is(#allrecords, #t-header) a:is(.btn-ferma, [href="#rs-farms"]) {
-  background-color: var(--rs-theme-tone, #133a70) !important;
-  color: #fff !important;
-}
-
 html[data-rs-catalog="farms"] :is(.uc-rs-accent, .uc-rs-accent .tn-atom) {
-  color: var(--rs-theme-accent) !important;
+  color: var(--rs-theme-tone) !important;
 }
+
 html[data-rs-catalog="farms"] :is(.uc-rs-button, .uc-rs-button .tn-atom) {
   background-color: var(--rs-theme-accent) !important;
   border-color: var(--rs-theme-accent) !important;
   color: #fff !important;
 }
-html[data-rs-catalog="farms"] :is(
-  .t-store__prod-popup__price,
-  .t-store__prod-popup__price-value,
-  .t-store__prod-popup__btn,
-  .t-store__filter__chosen-val
-) { color: var(--rs-theme-tone) !important; }
-html[data-rs-catalog="farms"] .t-store__prod-popup__btn {
-  background-color: var(--rs-theme-accent) !important;
+
+#allrecords .rs-switchbar {
+  --rs-switch-paper: #e7eef9;
+  --rs-switch-line: #cad7ed;
+  --rs-switch-ink: #15396b;
+  box-sizing: border-box;
+  background: var(--rs-switch-paper);
+  padding: 10px clamp(16px, 3vw, 48px);
+  display: flex;
+  justify-content: flex-end;
+}
+
+html[data-rs-catalog="farms"] #allrecords .rs-switchbar {
+  --rs-switch-paper: #e6f2e7;
+  --rs-switch-ink: #205338;
+  --rs-switch-line: #cbded0;
+}
+
+.rs-switchbar__track {
+  display: flex;
+  gap: 4px;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid var(--rs-switch-line);
+  border-radius: 999px;
+  background: #fff;
+}
+
+#allrecords .rs-switchbar a.rs-switchbar__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border-radius: 999px;
+  text-align: center;
+  font: 700 14px/1.2 Manrope, Arial, sans-serif;
+  color: var(--rs-switch-ink) !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  background: transparent;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+#allrecords .rs-switchbar a.rs-switchbar__link:hover {
+  background: var(--rs-switch-paper);
+}
+#allrecords .rs-switchbar a.rs-switchbar__link[aria-current="true"] {
+  background: var(--rs-switch-ink);
   color: #fff !important;
 }
-
-.rs-farms-content {
-  color: #142e23;
-  font-family: "Manrope Variable", Manrope, Arial, sans-serif;
-  background: #f3f8f3;
+#allrecords .rs-switchbar__link:focus-visible {
+  outline: 2px solid var(--rs-switch-ink);
+  outline-offset: 2px;
 }
-.rs-farms-content * { box-sizing: border-box; }
-.rs-farms-wrap { width: min(100% - 64px, 1440px); margin-inline: auto; }
-.rs-farms-content section { scroll-margin-top: 80px; }
-.rs-farms-content h1, .rs-farms-content h2, .rs-farms-content h3 { margin: 0 0 16px; }
-.rs-farms-content h1 { font-size: clamp(42px, 6vw, 106px); letter-spacing: -.055em; line-height: .99; }
-.rs-farms-content h1 span { color: #b7e0b7; }
-.rs-farms-content h2 { font-size: clamp(30px, 4vw, 54px); letter-spacing: -.04em; line-height: 1.07; }
-.rs-farms-content h3 { font-size: 21px; line-height: 1.2; }
-.rs-farms-content p { margin: 0 0 20px; font-size: 17px; line-height: 1.55; }
-.rs-farms-content a { color: #205338 !important; }
-.rs-farms-content .rs-farms-cta {
-  display: inline-flex; min-height: 48px; align-items: center; justify-content: center;
-  padding: 10px 20px; border-radius: 10px; background: #b7e0b7;
-  color: #142e23 !important; font-weight: 800; text-decoration: none;
+
+html:has(.rs-switchbar) :is(.btn-naves, .btn-ferma):not(.rs-switchbar__link) {
+  display: none !important;
 }
-.rs-farms-content .rs-farms-cta:hover { background: #d3ecd0; }
 
-.rs-farms-hero { position: relative; isolation: isolate; overflow: hidden; background: #142e23; color: #fff; }
-.rs-farms-hero .rs-farms-wrap { padding-block: clamp(62px, 9vw, 150px); position: relative; }
-.rs-farms-hero img { position: absolute; inset: 0 0 0 auto; width: min(78%, 1400px); height: 100%; object-fit: cover; object-position: 70% center; z-index: -2; }
-.rs-farms-hero::before { content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(90deg, #142e23 10%, #142e23ef 36%, #142e2360 66%, #142e2328); }
-.rs-farms-hero p { max-width: 485px; }
-.rs-farms-intro { padding-block: 36px 22px; }
-.rs-farms-section { padding-block: clamp(45px, 7vw, 94px); }
-.rs-farms-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }
-.rs-farms-card { padding: 18px; border: 1px solid #cbded0; border-radius: 14px; background: #fff; }
-.rs-farms-card img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: contain; margin-bottom: 14px; }
-.rs-farms-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 5vw, 70px); align-items: center; }
-.rs-farms-split > img { display: block; width: 100%; max-height: 310px; object-fit: contain; background: #fff; padding: 20px; border-radius: 14px; }
-.rs-farms-soft { background: #e6f2e7; }
-.rs-farms-dark { background: #142e23; color: #fff; }
-.rs-farms-dark a:not(.rs-farms-cta) { color: #ccedcc !important; }
-.rs-farms-content details { border-top: 1px solid #cbded0; padding-block: 14px; }
-.rs-farms-content summary { cursor: pointer; font-weight: 750; padding: 3px 0; }
-.rs-farms-content details p { margin: 10px 0 0; }
-.rs-farms-caption { font-size: 13px !important; color: #d5e7db; margin: 16px 0 0 !important; }
-
-@keyframes rs-farms-fade-in { from { opacity: .8; } to { opacity: 1; } }
-@media (prefers-reduced-motion: no-preference) {
-  html[data-rs-has-switched][data-rs-catalog="farms"] :is(.rs-farms-hero .rs-farms-wrap, .rs-farms-intro h2) {
-    animation: rs-farms-fade-in 170ms ease-out;
-  }
+@media (max-width: 560px) {
+  #allrecords .rs-switchbar__track { width: 100%; }
+  #allrecords .rs-switchbar a.rs-switchbar__link { flex: 1; padding-inline: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  :is(a[href="#rs-attachments"], a[href="#rs-farms"]) { transition: none !important; }
-}
-@media (max-width: 720px) {
-  .rs-farms-wrap { width: calc(100% - 36px); }
-  .rs-farms-hero img { width: 100%; }
-  .rs-farms-hero::before { background: linear-gradient(90deg, #142e23f5, #142e23ad); }
-  .rs-farms-grid, .rs-farms-split { grid-template-columns: 1fr; }
+  #allrecords .rs-switchbar a.rs-switchbar__link { transition: none; }
 }
 </style>
 
-<div id="rs-farms-before" class="rs-farms-content" lang="ru">
-  <section class="rs-farms-hero">
-    <img src="https://raw.githubusercontent.com/yask1chw/testtest/farm-equipment/farm-equipment/images/farm-hero.webp" alt="" width="1440" height="960" decoding="async" fetchpriority="low">
-    <div class="rs-farms-wrap">
-      <h1>Оборудование<br><span>для ферм КРС</span></h1>
-      <p>Стойла, ограждения кормового стола, калитки, поилки с подогревом и клетки для телят.</p>
-      <a class="rs-farms-cta" href="#rs-catalog">Смотреть каталог ↓</a>
-      <p class="rs-farms-caption">Иллюстрация молочной фермы</p>
-    </div>
-  </section>
-  <section class="rs-farms-intro rs-farms-wrap" id="rs-farms-catalog">
-    <h2>Каталог оборудования для ферм</h2>
-    <p>Сравните размеры, комплектацию и цены с НДС. Для многих изделий доступны окрашенная сталь и горячее цинкование.</p>
-  </section>
-</div>
-
-<div id="rs-farms-after" class="rs-farms-content" lang="ru">
-  <section class="rs-farms-section rs-farms-wrap" id="rs-farms-tasks">
-    <h2>Оборудование под задачу</h2>
-    <div class="rs-farms-grid">
-      <article class="rs-farms-card">
-        <img src="https://raw.githubusercontent.com/yask1chw/testtest/farm-equipment/farm-equipment/images/stall-loop.png" loading="lazy" decoding="async" alt="Чертёж стойловой дуги">
-        <h3>Обустройство стойл</h3>
-        <p>Дуги и одно- или двухрядные стойла для беспривязного содержания. Для привязного содержания — стойла вилочного типа и цепи.</p>
-      </article>
-      <article class="rs-farms-card">
-        <img src="https://raw.githubusercontent.com/yask1chw/testtest/farm-equipment/farm-equipment/images/headlock-frame.png" loading="lazy" decoding="async" alt="Чертёж хедлока с профильным каркасом">
-        <h3>Кормление и поение</h3>
-        <p>Хедлоки и диагональные ограждения для КРС и телят. Групповые поилки с подогревом на 100, 150 и 200 л.</p>
-      </article>
-      <article class="rs-farms-card">
-        <img src="https://raw.githubusercontent.com/yask1chw/testtest/farm-equipment/farm-equipment/images/gate.png" loading="lazy" decoding="async" alt="Чертёж телескопической калитки">
-        <h3>Проходы и зоны для телят</h3>
-        <p>Телескопические калитки, четырёхтрубные ограждения и три типоразмера клеток для телят.</p>
-      </article>
-    </div>
-  </section>
-  <section class="rs-farms-section rs-farms-soft" id="rs-farms-company">
-    <div class="rs-farms-wrap rs-farms-split">
-      <div>
-        <h2>ПСК «РОСТСИЛА»</h2>
-        <p>Оборудование для животноводческих ферм и комплектующие. В каталоге указаны исполнения, цены с НДС и комплектация по прайсу.</p>
-        <a href="#rs-contacts">Контакты и реквизиты ↓</a>
-      </div>
-      <img src="https://raw.githubusercontent.com/yask1chw/testtest/farm-equipment/farm-equipment/images/fence.png" loading="lazy" decoding="async" alt="Чертёж четырёхтрубного ограждения">
-    </div>
-  </section>
-  <section class="rs-farms-section rs-farms-dark" id="rs-farms-quote">
-    <div class="rs-farms-wrap rs-farms-split">
-      <div>
-        <h2>Поможем подобрать комплектацию</h2>
-        <p>Укажите, какое оборудование нужно, количество и размеры. Если есть схема помещения, приложите её к письму.</p>
-        <a class="rs-farms-cta" href="mailto:psk-rostsila@mail.ru?subject=Подбор%20оборудования%20для%20фермы">Написать по подбору →</a>
-      </div>
-      <img src="https://raw.githubusercontent.com/yask1chw/testtest/farm-equipment/farm-equipment/images/trough.png" loading="lazy" decoding="async" alt="Чертёж групповой поилки с подогревом">
-    </div>
-  </section>
-  <section class="rs-farms-section rs-farms-wrap" id="rs-farms-faq">
-    <h2>Частые вопросы</h2>
-    <details><summary>Какие покрытия можно выбрать?</summary><p>Для изделий, где в прайсе указаны два покрытия, доступны окрашенная сталь и горячее цинкование.</p></details>
-    <details><summary>На сколько мест рассчитаны хедлоки?</summary><p>При шаге стоек 3 м модели для КРС рассчитаны на 4 места, модель для телят — на 5.</p></details>
-    <details><summary>Включён ли НДС в стоимость?</summary><p>Да, в прайсе указана цена за единицу с НДС. Актуальную комплектацию и стоимость можно уточнить по телефону.</p></details>
-  </section>
-  <section class="rs-farms-section rs-farms-dark" id="rs-farms-contacts">
-    <div class="rs-farms-wrap">
-      <h2>Контакты</h2>
-      <p>ООО «ПСК РОСТСИЛА»<br>426028, г. Ижевск, ул. Пойма, д. 31<br>ИНН 1800001284 · КПП 180001001</p>
-      <p><a href="tel:+73412600930">+7 (3412) 60-09-30</a> · <a href="tel:+79225134448">+7 922 513-44-48</a><br><a href="mailto:psk-rostsila@mail.ru">psk-rostsila@mail.ru</a></p>
-    </div>
-  </section>
-</div>
+<nav class="rs-switchbar" aria-label="Направление каталога">
+  <div class="rs-switchbar__track">
+    <a class="rs-switchbar__link" href="#rs-attachments" aria-current="true">Навесное оборудование</a>
+    <a class="rs-switchbar__link" href="#rs-farms">Оборудование для ферм</a>
+  </div>
+</nav>
 
 <script>
 (() => {
   const root = document.documentElement;
-  if (root.dataset.rsCatalogReady) return;
-  root.dataset.rsCatalogReady = '1';
+  const switches = 'a[href="#rs-attachments"], a[href="#rs-farms"]';
   root.dataset.rsCatalog = 'attachments';
 
-  const switches = 'a[href="#rs-attachments"], a[href="#rs-farms"]';
-  const farmAnchors = {
-    '#rs-catalog': 'rs-farms-catalog',
-    '#catalog': 'rs-farms-catalog',
-    '#rs-tasks': 'rs-farms-tasks',
-    '#rs-company': 'rs-farms-company',
-    '#rs-quote': 'rs-farms-quote',
-    '#rs-faq': 'rs-farms-faq',
-    '#rs-contacts': 'rs-farms-contacts'
-  };
-  const modeOf = link => link.hash === '#rs-farms' ? 'farms' : 'attachments';
-
   function markMenu() {
+    const active = root.dataset.rsCatalog === 'farms' ? '#rs-farms' : '#rs-attachments';
     for (const link of document.querySelectorAll(switches)) {
-      if (modeOf(link) === root.dataset.rsCatalog) link.setAttribute('aria-current', 'true');
+      if (link.hash === active) link.setAttribute('aria-current', 'true');
       else link.removeAttribute('aria-current');
     }
   }
 
-  function placeFarmBlocks() {
-    const catalog = document.querySelector('.uc-catalog-2');
-    const before = document.getElementById('rs-farms-before');
-    const after = document.getElementById('rs-farms-after');
-    if (!catalog || !before || !after) return;
-    if (catalog.previousElementSibling !== before) catalog.before(before);
-    if (catalog.nextElementSibling !== after) catalog.after(after);
-  }
+  let imageRefresh;
+  document.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest?.(switches);
+    if (!link) return;
 
-  let imageRefresh = null;
-  function refreshImages() {
+    event.preventDefault();
+    event.stopPropagation();
+    const next = link.hash === '#rs-farms' ? 'farms' : 'attachments';
+    if (root.dataset.rsCatalog === next) return;
+
+    root.dataset.rsCatalog = next;
+    markMenu();
     clearTimeout(imageRefresh);
     imageRefresh = setTimeout(() => {
       if (typeof window.t_lazyload_update === 'function') window.t_lazyload_update();
     }, 170);
-  }
-
-  function init() {
-    placeFarmBlocks();
-    markMenu();
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init, {once: true});
-  } else init();
-
-  document.addEventListener('click', event => {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const link = event.target.closest?.('a[href]');
-    if (!link) return;
-
-    if (link.matches(switches)) {
-      event.preventDefault();
-      event.stopPropagation();
-      const next = modeOf(link);
-      if (root.dataset.rsCatalog === next) return;
-      root.dataset.rsHasSwitched = '1';
-      root.dataset.rsCatalog = next;
-      markMenu();
-      refreshImages();
-      return;
-    }
-
-    if (root.dataset.rsCatalog !== 'farms') return;
-    const destination = document.getElementById(farmAnchors[link.getAttribute('href')] || '');
-    if (!destination) return;
-    event.preventDefault();
-    event.stopPropagation();
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    destination.scrollIntoView({behavior: reduced ? 'instant' : 'smooth'});
   }, true);
 })();
 </script>
