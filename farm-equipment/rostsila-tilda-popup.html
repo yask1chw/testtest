@@ -1,0 +1,215 @@
+<!-- Попап: замените прежнюю стилизацию описания и характеристик этим файлом. -->
+<style>
+:is(.t-popup:has(.t-catalog__prod-popup__text, .t-store__prod-popup__text,
+    .js-catalog-prod-all-text, .js-store-prod-all-text),
+    .t-catalog__product-popup, .t-store__product-popup,
+    .t-catalog__prod-popup, .t-store__prod-popup) {
+  --rsp-font: "Manrope Variable", Arial, sans-serif;
+  --rsp-ink: #101c2e;
+  --rsp-accent: var(--rs-theme-accent, #1a53ac);
+  --rsp-tone: var(--rs-theme-tone, #133a70);
+  --rsp-line: var(--rs-theme-line, #dce5f1);
+  --rsp-paper: var(--rs-theme-paper, #f5f8fc);
+
+  @media (min-width: 981px) {
+    & :is(.t-catalog__prod-popup__info, .t-store__prod-popup__info) {
+      box-sizing: border-box;
+      width: min(510px, calc(50% - 40px)) !important;
+      max-width: none !important;
+    }
+  }
+
+  & :is(.t-catalog__prod-popup__name, .t-store__prod-popup__name) {
+    color: var(--rsp-ink) !important;
+    font: 800 clamp(23px, 2vw, 32px)/1.16 var(--rsp-font) !important;
+    letter-spacing: -.035em;
+  }
+
+  & :is(.t-catalog__prod-popup__sku, .t-store__prod-popup__sku,
+        .t-catalog__prod-popup__brand, .t-store__prod-popup__brand) {
+    color: #526174 !important;
+    font: 650 12px/1.5 var(--rsp-font) !important;
+  }
+
+  & :is(.t-catalog__prod-popup__price, .t-store__prod-popup__price),
+  & :is(.t-catalog__prod-popup__price, .t-store__prod-popup__price) > div {
+    color: var(--rsp-tone) !important;
+    font: 800 clamp(21px, 1.65vw, 27px)/1.2 var(--rsp-font) !important;
+  }
+
+  & select {
+    color: var(--rsp-ink) !important;
+    background-color: var(--rsp-paper) !important;
+    border-color: var(--rsp-line) !important;
+    border-radius: 7px !important;
+    font: 650 14px/1.35 var(--rsp-font) !important;
+  }
+
+  & :is(.t-catalog__prod-popup__btn, .t-store__prod-popup__btn) {
+    color: #fff !important;
+    background-color: var(--rsp-accent) !important;
+    border-color: var(--rsp-accent) !important;
+    border-radius: 8px !important;
+    font-family: var(--rsp-font) !important;
+    font-weight: 800 !important;
+  }
+
+  & :is(.t-catalog__prod-popup__text, .t-store__prod-popup__text,
+        .js-catalog-prod-all-text, .js-store-prod-all-text) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    color: var(--rsp-ink) !important;
+    font: 500 15px/1.6 var(--rsp-font) !important;
+    overflow-wrap: anywhere;
+  }
+
+  & .rs-spec-title {
+    margin: 0 0 10px;
+    color: var(--rsp-ink);
+    font: 800 17px/1.3 var(--rsp-font);
+  }
+
+  & .rs-spec-group {
+    margin: 0 0 8px;
+    border: 1px solid var(--rsp-line);
+    border-radius: 9px;
+    background: var(--rsp-paper);
+  }
+
+  & .rs-spec-group summary {
+    padding: 10px 12px;
+    color: var(--rsp-tone);
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  & .rs-spec-group ul {
+    margin: 0 !important;
+    padding: 0 12px 12px 29px !important;
+  }
+
+  & .rs-spec-group li + li { margin-top: 4px; }
+}
+
+:is(.t-popup, .t-catalog__product-popup, .t-store__product-popup,
+    .t-catalog__prod-popup, .t-store__prod-popup)
+:is(.t-catalog__prod-popup__text, .t-store__prod-popup__text,
+    .js-catalog-prod-all-text, .js-store-prod-all-text) {
+  & :where(p, div, span, li, strong, b) { color: inherit !important; }
+  & p + p { margin-top: .75em; }
+  & ul, & ol { padding-inline-start: 1.65em; }
+  & summary:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+}
+</style>
+<script>
+(() => {
+  const selector = [
+    '.t-catalog__prod-popup__text', '.t-store__prod-popup__text',
+    '.js-catalog-prod-all-text', '.js-store-prod-all-text'
+  ].join(',');
+  const popup = [
+    '.t-popup', '.t-catalog__product-popup', '.t-store__product-popup',
+    '.t-catalog__prod-popup', '.t-store__prod-popup'
+  ].join(',');
+  const heading = 'Характеристики по исполнениям';
+
+  function group(title, fields, open) {
+    const details = document.createElement('details');
+    details.className = 'rs-spec-group';
+    details.open = open;
+    const summary = document.createElement('summary');
+    summary.textContent = title;
+    const list = document.createElement('ul');
+    for (const field of fields.map(field => field.trim()).filter(Boolean)) {
+      const item = document.createElement('li');
+      item.textContent = field;
+      list.append(item);
+    }
+    details.append(summary, list);
+    return details;
+  }
+
+  function parts(text) {
+    return text.split(/,\s+(?=[А-ЯЁA-Z][^—]*?\s—\s)/);
+  }
+
+  function format(box) {
+    if (!box.isConnected || !box.closest(popup) || box.querySelector(selector)) return;
+    if (box.querySelector('a,img,table,iframe,ul,ol,details,button,input,select')) return;
+
+    const copy = box.cloneNode(true);
+    for (const br of copy.querySelectorAll('br')) br.replaceWith('\n');
+    const text = copy.textContent.trim();
+    const paragraph = text.replace(/\s+/g, ' ');
+    const cut = paragraph.indexOf(heading);
+
+    if (cut >= 0) {
+      const shared = paragraph.slice(0, cut).replace(/^Общие характеристики\s*/, '').trim();
+      const rest = paragraph.slice(cut + heading.length).replace(/^\s*[:.]?\s*/, '');
+      const variants = [...rest.matchAll(/\b(RS-(?:[A-Z0-9]+-)+\d{2})\s*·\s*/g)];
+      if (!variants.length || variants[0].index !== 0) return;
+
+      const title = document.createElement('h3');
+      title.className = 'rs-spec-title';
+      title.textContent = heading;
+      const output = [title];
+      if (shared) output.push(group('Общие характеристики', parts(shared), true));
+      for (let i = 0; i < variants.length; i++) {
+        const match = variants[i];
+        const start = match.index + match[0].length;
+        const end = variants[i + 1]?.index ?? rest.length;
+        output.push(group(match[1], parts(rest.slice(start, end)), i === 0));
+      }
+      box.replaceChildren(...output);
+      return;
+    }
+
+    const kit = text.match(/^Комплектация\s*:\s*[-–—•]\s*([\s\S]+)$/i);
+    if (!kit) return;
+    const fields = kit[1].split(/\s*(?:;|\n)\s*[-–—•]\s*/).map(field =>
+      field.replace(/\s+/g, ' ').replace(/;\s*$/, '').trim()
+    );
+    if (fields.length < 2) return;
+    box.replaceChildren(group('Комплектация', fields, true));
+  }
+
+  let pending = false;
+  const queued = new Set();
+
+  function collect(node) {
+    const element = node.nodeType === Node.ELEMENT_NODE ? node : node.parentElement;
+    if (!element) return;
+    const box = element.closest(selector);
+    if (box) queued.add(box);
+    if (node.nodeType === Node.ELEMENT_NODE) {
+      for (const child of element.querySelectorAll(selector)) queued.add(child);
+    }
+  }
+
+  function schedule() {
+    if (pending || !queued.size) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      pending = false;
+      const boxes = [...queued];
+      queued.clear();
+      boxes.forEach(format);
+    });
+  }
+
+  new MutationObserver(records => {
+    for (const record of records) {
+      const target = record.target.nodeType === Node.ELEMENT_NODE ?
+        record.target : record.target.parentElement;
+      const box = target?.closest(selector);
+      if (box) queued.add(box);
+      for (const node of record.addedNodes) collect(node);
+    }
+    schedule();
+  }).observe(document.body, {subtree: true, childList: true, characterData: true});
+
+  collect(document.body);
+  schedule();
+})();
+</script>

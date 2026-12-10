@@ -1,0 +1,647 @@
+<!-- Каталог: замените прежний блок стилей каталога этим файлом целиком. -->
+<style>
+@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/manrope@5.2.8/index.css");
+
+#allrecords :is(.uc-catalog-1, .uc-catalog-2,
+  .r:has(.js-catalog-grid-cont, .js-store-grid-cont)) {
+  --rs-ink: #101c2e;
+  --rs-muted: #526174;
+  --rs-blue: #1a53ac;
+  --rs-border: #dfe7f1;
+  --rs-font: "Manrope Variable", Arial, sans-serif;
+  --rs-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
+  --rs-gap: 18px;
+  background-color: #f7f9fc !important;
+  color: var(--rs-ink);
+
+  & :is(.t-section__title, .t-catalog__title, .t-store__title) {
+    font: 800 clamp(30px, 3.6vw, 55px)/1.08 var(--rs-font) !important;
+    color: var(--rs-ink) !important;
+    letter-spacing: -.05em;
+  }
+
+  & :is(.t-catalog__cont-w-filter, .t-store__cont-w-filter) {
+    box-sizing: border-box;
+    width: calc(100% - 48px) !important;
+    max-width: 1360px !important;
+    margin-inline: auto !important;
+  }
+
+  & :is(.t-catalog__card-list, .t-store__card-list, .js-catalog-grid-cont, .js-store-grid-cont)
+    :where(.t-catalog__card, .t-store__card) {
+    box-sizing: border-box;
+  }
+
+  & :is(.t-catalog__card-list, .t-store__card-list, .js-catalog-grid-cont, .js-store-grid-cont):has(> :is(.t-catalog__card, .t-store__card)):not([hidden], .t-hidden, [style*="display:none"], [style*="display: none"]) {
+    display: grid !important;
+    grid-template-columns: var(--rs-columns);
+    gap: var(--rs-gap) !important;
+  }
+
+  & :is(.t-catalog__card-list, .t-store__card-list, .js-catalog-grid-cont, .js-store-grid-cont):has(> :is(.t-catalog__card, .t-store__card)) > :is(.t-clear, .t-catalog__grid-separator, .t-store__grid-separator) {
+    display: none !important;
+  }
+
+  & :is(.t-catalog__card, .t-store__card) {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: none !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #fff !important;
+    border: 1px solid var(--rs-border) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 3px 8px #18365109;
+    overflow: hidden;
+    text-align: left !important;
+    transition: box-shadow .18s, border-color .18s;
+  }
+
+  & :is(.t-catalog__card, .t-store__card):is(:hover, :focus-within) {
+    border-color: #96b1d5 !important;
+    box-shadow: 0 10px 24px #0f2a4d16;
+  }
+
+  & :is(.t-catalog__card__imgwrapper, .t-store__card__imgwrapper) {
+    position: relative;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 1.55;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    background-color: #e6edf5;
+    overflow: hidden;
+  }
+
+  & :is(.t-catalog__card__bgimg, .t-store__card__bgimg) {
+    background-size: cover !important;
+    background-position: center !important;
+  }
+
+  & :is(.t-catalog__card__contentwrapper, .t-store__card__wrap_txt-and-btns) {
+    box-sizing: border-box;
+    padding: 16px !important;
+    text-align: left !important;
+  }
+
+  & :is(.t-catalog__card__title, .t-store__card__title) {
+    color: var(--rs-ink) !important;
+    font: 800 clamp(17px, 1.5vw, 22px)/1.22 var(--rs-font) !important;
+    letter-spacing: -.025em;
+    overflow-wrap: anywhere;
+  }
+
+  & :is(.t-catalog__card__descr, .t-store__card__descr) {
+    color: var(--rs-muted) !important;
+    font: 500 13px/1.45 var(--rs-font) !important;
+  }
+
+  & :is(.t-catalog__card__price, .t-store__card__price) {
+    color: var(--rs-ink) !important;
+    font: 800 clamp(16px, 1.45vw, 22px)/1.2 var(--rs-font) !important;
+    letter-spacing: -.025em;
+  }
+
+  & :is(.t-catalog__card__btn, .t-store__card__btn) {
+    min-height: 39px;
+    color: #174b8d !important;
+    background-color: #eaf1fb !important;
+    border: 1px solid #dce8f9 !important;
+    border-radius: 8px !important;
+    font-family: var(--rs-font) !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+  }
+
+  & :is(.t-catalog__card__btn, .t-store__card__btn):hover {
+    color: #fff !important;
+    background-color: var(--rs-blue) !important;
+  }
+
+  & :is(.t-catalog__parts-switch-btn, .t-store__parts-switch-btn, .js-store-parts-switcher) {
+    box-sizing: border-box;
+    padding: 8px 13px !important;
+    color: #203b5e !important;
+    background-color: #fff !important;
+    border: 1px solid #d0dbe9 !important;
+    border-radius: 999px !important;
+    font: 800 13px/1.35 var(--rs-font) !important;
+    white-space: normal;
+  }
+
+  & :is(.t-catalog__parts-switch-btn, .t-store__parts-switch-btn, .js-store-parts-switcher):is(.t-active, .t-catalog__parts-current, .t-store__parts-current, [aria-selected="true"], [aria-pressed="true"]) {
+    border-color: #133a70 !important;
+    color: #fff !important;
+    background-color: #133a70 !important;
+  }
+
+  & :is(input[type="search"], .js-catalog-search-input, .js-store-search-input, .t-catalog__search-input, .t-store__search-input) {
+    box-sizing: border-box;
+    border: 1px solid #c8d4e4 !important;
+    border-radius: 8px !important;
+    color: var(--rs-ink) !important;
+    background-color: #fff !important;
+    font: 500 14px/1.4 var(--rs-font) !important;
+  }
+
+  & :is(a, button, input, select):focus-visible {
+    outline: 2px solid #498bf0;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 640px) {
+    & {
+      --rs-columns: repeat(2, minmax(0, 1fr));
+      --rs-gap: 10px;
+    }
+
+    & :is(.t-catalog__cont-w-filter, .t-store__cont-w-filter) {
+      width: calc(100% - 24px) !important;
+    }
+
+    & :is(.t-catalog__card__contentwrapper, .t-store__card__wrap_txt-and-btns) {
+      padding: 10px !important;
+    }
+
+    & :is(.t-catalog__card__title, .t-store__card__title) {
+      font-size: 14px !important;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    & :is(.t-catalog__card, .t-store__card) { transition: none; }
+  }
+}
+</style>
+
+<style>
+#allrecords :is(.uc-catalog-1, .uc-catalog-2,
+  .r:has(.js-catalog-grid-cont, .js-store-grid-cont)) {
+  --rs-edge: 40px;
+  --rs-columns: repeat(4, minmax(0, 1fr));
+  --rs-gap: 18px;
+
+  /* Общая ширина каталога */
+  & :is(.t-catalog__cont-w-filter, .t-store__cont-w-filter,
+        .js-catalog-cont-w-filter, .js-store-cont-w-filter) {
+    box-sizing: border-box;
+    width: calc(100% - var(--rs-edge) * 2) !important;
+    max-width: none !important;
+    margin-inline: auto !important;
+    padding-inline: 0 !important;
+  }
+
+  & :is(.t-catalog__cont-wrapper, .t-store__cont-wrapper, .t-catalog__card-list, .t-store__card-list),
+  & :is(.t-catalog__cont-wrapper, .t-store__cont-wrapper):not(:has(> :is(.t-catalog__sidebar, .t-store__sidebar))) > :is(.js-catalog-grid-cont, .js-store-grid-cont, .js-catalog-grid-cont-preloader, .js-store-grid-cont-preloader) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+  }
+
+  /* Вкладки категорий */
+  & :is(.t-catalog__parts-switch-btn, .t-store__parts-switch-btn,
+        .js-catalog-parts-switcher, .js-store-parts-switcher) {
+    box-sizing: border-box;
+    padding: 9px 14px !important;
+    border: 1px solid #d0dbe9 !important;
+    border-radius: 999px !important;
+    background: #fff !important;
+    color: #203b5e !important;
+    font: 800 14px/1.3 var(--rs-font, Arial, sans-serif) !important;
+    text-decoration: none !important;
+  }
+
+  & :is(.t-catalog__parts-switch-btn, .t-store__parts-switch-btn,
+        .js-catalog-parts-switcher, .js-store-parts-switcher):hover {
+    border-color: #7a9ac5 !important;
+  }
+
+  & :is(.t-catalog__parts-item-title, .t-store__parts-item-title) {
+    color: inherit !important;
+    font: inherit !important;
+  }
+
+  & :is(.t-catalog__parts-current, .t-store__parts-current,
+        .js-catalog-parts-switcher.t-active, .js-store-parts-switcher.t-active,
+        .js-catalog-parts-switcher[aria-selected="true"],
+        .js-store-parts-switcher[aria-selected="true"]) {
+    opacity: 1 !important;
+    color: #fff !important;
+    background: #133a70 !important;
+    border-color: #133a70 !important;
+  }
+
+  /* Поиск, сортировка и фильтры */
+  & :is(.t-catalog__filter, .t-store__filter) {
+    color: #203b5e;
+    font-family: var(--rs-font, Arial, sans-serif) !important;
+  }
+
+  & :is(input[type="search"], input[placeholder^="Поиск"],
+        .js-catalog-search-input, .js-store-search-input, [class*="__search"] input,
+        .t-catalog__filter select, .t-store__filter select,
+        .t-catalog__filter__custom-sel, .t-store__filter__custom-sel,
+        .t-catalog__filter__opts-mob-btn, .t-store__filter__opts-mob-btn) {
+    box-sizing: border-box;
+    min-height: 42px;
+    background-color: #fff !important;
+    color: #203b5e !important;
+    border: 1px solid #c8d4e4 !important;
+    border-radius: 8px !important;
+    font: 650 14px/1.35 var(--rs-font, Arial, sans-serif) !important;
+  }
+
+  & :is(input[type="search"], input[placeholder^="Поиск"], [class*="__search"] input)::placeholder {
+    color: #526174 !important;
+    opacity: 1;
+  }
+
+  & :is(.t-catalog__search-btn, .t-store__search-btn,
+        .t-catalog__search-button, .t-store__search-button,
+        [class*="__search"] :is(button, [role="button"])) {
+    color: #174b8d !important;
+    background-color: #eaf1fb !important;
+    border-color: #c8d4e4 !important;
+  }
+
+  & :is(.t-catalog__filter__item-title, .t-store__filter__item-title,
+        .t-catalog__filter__reset, .t-store__filter__reset) {
+    color: #174b8d !important;
+    font-weight: 750 !important;
+  }
+
+  /* Кнопка «Загрузить ещё» */
+  & :is(.t-catalog__load-more-btn-wrap, .t-store__load-more-btn-wrap) {
+    margin-top: 30px !important;
+    text-align: center;
+  }
+
+  & :is(.js-catalog-load-more-btn, .js-store-load-more-btn,
+        .t-catalog__load-more-btn, .t-store__load-more-btn) {
+    min-height: 48px;
+    padding-inline: 24px !important;
+    border: 1px solid #b9c9de !important;
+    border-radius: 9px !important;
+    background: #fff !important;
+    color: #14365e !important;
+    font: 800 14px/1.2 var(--rs-font, Arial, sans-serif) !important;
+  }
+
+  & :is(.js-catalog-load-more-btn, .js-store-load-more-btn,
+        .t-catalog__load-more-btn, .t-store__load-more-btn):not(:disabled):hover {
+    background: #eaf1fb !important;
+    border-color: #5282bd !important;
+  }
+
+  @media (max-width: 1070px) {
+    & {
+      --rs-edge: 24px;
+      --rs-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 720px) {
+    & {
+      --rs-edge: 16px;
+      --rs-columns: repeat(2, minmax(0, 1fr));
+      --rs-gap: 10px;
+    }
+  }
+}
+</style>
+
+<style>
+#allrecords :is(.uc-catalog-1, .uc-catalog-2,
+  .r:has(.js-catalog-grid-cont, .js-store-grid-cont)) {
+  & :is(.t-catalog__card__btns-wrapper, .t-store__card__btns-wrapper) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    align-self: stretch !important;
+  }
+
+  & :is(.t-catalog__card__btn, .t-store__card__btn):not(.t-catalog__card__btn_icon) {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: none !important;
+    flex: 1 1 100% !important;
+    margin-inline: 0 !important;
+    justify-content: center;
+    text-align: center;
+  }
+
+  & :is(.t-catalog__parts-current, .t-store__parts-current,
+        .js-catalog-parts-switcher.t-active, .js-store-parts-switcher.t-active,
+        .js-catalog-parts-switcher[aria-selected="true"],
+        .js-store-parts-switcher[aria-selected="true"]),
+  & :is(.t-catalog__parts-current, .t-store__parts-current,
+        .js-catalog-parts-switcher.t-active, .js-store-parts-switcher.t-active,
+        .js-catalog-parts-switcher[aria-selected="true"],
+        .js-store-parts-switcher[aria-selected="true"]) * {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+  }
+}
+
+#allrecords .rs-inline-tabs {
+  position: relative;
+  z-index: 5;
+  pointer-events: none;
+}
+
+#allrecords .rs-inline-tabs :is(a, button, [role="tab"]) {
+  pointer-events: auto;
+}
+
+#allrecords .rs-inline-tools {
+  position: relative;
+  z-index: 4;
+  transform: translateY(var(--rs-tools-offset));
+}
+
+#allrecords .rs-inline-products {
+  margin-top: var(--rs-products-margin) !important;
+}
+</style>
+
+<script>
+(() => {
+  const page = document.getElementById('allrecords');
+  if (!page || page.dataset.rsDualDesktop) return;
+  page.dataset.rsDualDesktop = 'true';
+
+  const gridSelector = '.js-catalog-grid-cont,.js-store-grid-cont';
+  const productSelector = '.t-catalog__card,.t-store__card';
+  const tabSelector = [
+    '.js-catalog-parts-switcher', '.js-store-parts-switcher',
+    '.t-catalog__parts-switch-btn', '.t-store__parts-switch-btn'
+  ].join(',');
+  const searchSelector = [
+    'input[type="search"]', 'input[placeholder^="Поиск"]',
+    '.js-catalog-search-input', '.js-store-search-input',
+    '[class*="__search"] input'
+  ].join(',');
+  const sortSelector = [
+    '.t-catalog__filter__custom-sel', '.t-store__filter__custom-sel',
+    '[class*="__sort"]', '[class*="-sort"]',
+    '.t-catalog__filter select', '.t-store__filter select'
+  ].join(',');
+  const filterSelector = [
+    '.t-catalog__filter__controls-wrapper', '.t-store__filter__controls-wrapper',
+    '.t-catalog__filter', '.t-store__filter'
+  ].join(',');
+
+  let frame;
+  let styled = [];
+
+  function visible(element) {
+    const box = element.getBoundingClientRect();
+    return box.width > 0 && box.height > 0 &&
+      getComputedStyle(element).visibility !== 'hidden';
+  }
+
+  function commonParent(elements, boundary) {
+    let candidate = elements[0].parentElement;
+    while (candidate && candidate !== boundary) {
+      if (elements.every(element => candidate.contains(element))) return candidate;
+      candidate = candidate.parentElement;
+    }
+  }
+
+  function align() {
+    frame = null;
+    styled.forEach(({tabs, tools, products}) => {
+      tabs.classList.remove('rs-inline-tabs');
+      tools.classList.remove('rs-inline-tools');
+      products.classList.remove('rs-inline-products');
+      tools.style.removeProperty('--rs-tools-offset');
+      products.style.removeProperty('--rs-products-margin');
+    });
+    styled = [];
+
+    if (!matchMedia('(min-width: 1000px)').matches) return;
+
+    const records = new Set(
+      [...page.querySelectorAll(gridSelector)]
+        .map(grid => grid.closest('.uc-catalog-1, .uc-catalog-2') || grid.closest('.r'))
+        .filter(record => record && record.getClientRects().length)
+    );
+
+    for (const record of records) {
+      const tabs = [...record.querySelectorAll(tabSelector)]
+        .filter(tab => visible(tab) && !tab.querySelector(tabSelector));
+      const search = [...record.querySelectorAll(searchSelector)].find(visible);
+      const firstProduct = [...record.querySelectorAll(productSelector)].find(visible);
+      if (tabs.length < 2 || !search || !firstProduct) continue;
+
+      const tabsBox = commonParent(tabs, record);
+      const searchBox = search.getBoundingClientRect();
+      const searchCenter = searchBox.top + searchBox.height / 2;
+
+      const sort = [...record.querySelectorAll(sortSelector)].find(control => {
+        if (!visible(control) || control.contains(search) ||
+            control.querySelector(productSelector)) return false;
+        const box = control.getBoundingClientRect();
+        return box.left >= searchBox.right - 4 &&
+          Math.abs(box.top + box.height / 2 - searchCenter) < 14;
+      });
+
+      const tools = sort ? commonParent([search, sort], record) : search.closest(filterSelector);
+      const products = firstProduct.closest(
+        '.t-catalog__card-list,.t-store__card-list,.js-catalog-grid-cont,.js-store-grid-cont'
+      );
+      if (!tabsBox || !tools || !products || tools.contains(tabsBox) ||
+          tools.contains(products) || tabsBox.contains(tools)) continue;
+
+      const tabRects = tabs.map(tab => tab.getBoundingClientRect());
+      const first = tabRects[0];
+      if (tabRects.some(box => Math.abs(box.top - first.top) > 8)) continue;
+      const controlsLeft = sort ? Math.min(searchBox.left, sort.getBoundingClientRect().left) : searchBox.left;
+      if (Math.max(...tabRects.map(box => box.right)) + 18 > controlsLeft) continue;
+
+      const offset = first.top + first.height / 2 - searchCenter;
+      if (offset >= -4) continue;
+
+      const margin = parseFloat(getComputedStyle(products).marginTop) || 0;
+      tabsBox.classList.add('rs-inline-tabs');
+      tools.classList.add('rs-inline-tools');
+      tools.style.setProperty('--rs-tools-offset', offset + 'px');
+      products.classList.add('rs-inline-products');
+      products.style.setProperty('--rs-products-margin', margin + offset + 'px');
+      styled.push({tabs: tabsBox, tools, products});
+    }
+  }
+
+  function schedule() {
+    if (frame == null) frame = requestAnimationFrame(align);
+  }
+
+  window.addEventListener('resize', schedule, {passive: true});
+  new MutationObserver(schedule).observe(page, {childList: true, subtree: true});
+  new MutationObserver(schedule).observe(document.documentElement, {
+    attributes: true, attributeFilter: ['data-rs-catalog']
+  });
+  if (document.fonts) document.fonts.ready.then(schedule);
+  schedule();
+})();
+</script>
+
+<style>
+.rs-mobile-sections { display: none; }
+
+@media (max-width: 720px) {
+  #allrecords .rs-native-parts { display: none !important; }
+
+  #allrecords .rs-mobile-sections {
+    display: grid;
+    gap: 6px;
+    margin: 0 0 14px;
+    color: #203b5e;
+    font: 800 13px/1.35 "Manrope Variable", Arial, sans-serif;
+  }
+
+  #allrecords .rs-mobile-sections select {
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    min-height: 46px;
+    padding: 8px 12px;
+    background: #fff;
+    color: #133a70;
+    border: 1px solid #c8d4e4;
+    border-radius: 9px;
+    font: 750 16px/1.35 "Manrope Variable", Arial, sans-serif;
+  }
+
+  #allrecords .rs-mobile-sections select:focus-visible {
+    outline: 2px solid #498bf0;
+    outline-offset: 3px;
+  }
+}
+</style>
+
+<script>
+(() => {
+  const page = document.getElementById('allrecords');
+  if (!page || page.dataset.rsDualMobile) return;
+  page.dataset.rsDualMobile = '1';
+
+  const mobile = matchMedia('(max-width: 720px)');
+  const tabSelector = [
+    '.js-catalog-parts-switcher', '.js-store-parts-switcher',
+    '.t-catalog__parts-switch-btn', '.t-store__parts-switch-btn'
+  ].join(',');
+  const activeSelector = [
+    '.t-catalog__parts-current', '.t-store__parts-current', '.t-active',
+    '[aria-selected="true"]', '[aria-pressed="true"]'
+  ].join(',');
+  const states = new WeakMap();
+
+  function labelOf(tab) {
+    return (tab.querySelector('.t-catalog__parts-item-title,.t-store__parts-item-title') || tab)
+      .textContent.trim().replace(/\s+/g, ' ');
+  }
+
+  function build(record) {
+    const tabs = [...record.querySelectorAll(tabSelector)]
+      .filter(tab => tab.getClientRects().length && labelOf(tab) && !tab.querySelector(tabSelector));
+    if (tabs.length < 2) return;
+
+    let group = tabs[0].parentElement;
+    while (group !== record && !tabs.every(tab => group.contains(tab))) {
+      group = group.parentElement;
+    }
+    if (group === record ||
+        group.querySelector('input,select,.js-catalog-grid-cont,.js-store-grid-cont')) return;
+
+    const field = document.createElement('label');
+    field.className = 'rs-mobile-sections';
+    const caption = document.createElement('span');
+    caption.textContent = 'Раздел каталога';
+    const select = document.createElement('select');
+
+    field.append(caption, select);
+    group.before(field);
+    group.classList.add('rs-native-parts');
+
+    select.addEventListener('change', () => {
+      const current = [...group.querySelectorAll(tabSelector)]
+        .find(tab => labelOf(tab) === select.value);
+      if (current) current.click();
+    });
+
+    const state = {group, select, field, key: ''};
+    states.set(record, state);
+    return state;
+  }
+
+  function update() {
+    if (!mobile.matches) return;
+    const records = new Set(
+      [...page.querySelectorAll('.js-catalog-grid-cont,.js-store-grid-cont')]
+        .map(grid => grid.closest('.uc-catalog-1, .uc-catalog-2') || grid.closest('.r'))
+        .filter(record => record && record.getClientRects().length)
+    );
+
+    for (const record of records) {
+      let state = states.get(record);
+      if (!state || !record.contains(state.group) || !record.contains(state.field)) {
+        if (state) {
+          state.field.remove();
+          state.group.classList.remove('rs-native-parts');
+        }
+        state = build(record);
+      }
+      if (!state) continue;
+
+      const tabs = [...state.group.querySelectorAll(tabSelector)].filter(tab => labelOf(tab));
+      if (tabs.length < 2) {
+        state.field.remove();
+        state.group.classList.remove('rs-native-parts');
+        states.delete(record);
+        continue;
+      }
+
+      const labels = [...new Set(tabs.map(labelOf))];
+      const key = JSON.stringify(labels);
+      if (key !== state.key) {
+        state.select.replaceChildren(...labels.map(label => new Option(label, label)));
+        state.key = key;
+      }
+
+      const active = tabs.find(tab => tab.matches(activeSelector));
+      if (active && state.select.value !== labelOf(active)) {
+        state.select.value = labelOf(active);
+      }
+    }
+  }
+
+  let pending = false;
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => { pending = false; update(); });
+  }
+
+  new MutationObserver(changes => {
+    if (changes.some(change => change.type === 'childList' ||
+        change.target.matches(tabSelector) || change.target.closest(tabSelector))) schedule();
+  }).observe(page, {
+    subtree: true, childList: true, attributes: true,
+    attributeFilter: ['class', 'aria-selected', 'aria-pressed']
+  });
+
+  new MutationObserver(schedule).observe(document.documentElement, {
+    attributes: true, attributeFilter: ['data-rs-catalog']
+  });
+  mobile.addEventListener('change', schedule);
+  window.addEventListener('load', schedule, {once: true});
+  schedule();
+})();
+</script>
