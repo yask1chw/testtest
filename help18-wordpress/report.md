@@ -40,3 +40,65 @@
 - Обновление заполняет только пустые фокусные фразы у записей с отметкой исходного импорта. На главной заменяются только прежние значения пакета или пустые метаданные.
 - Повторный импорт добавил 15 редакционных черновиков из анонсов Readdy. Раздел статей формируется по статусу публикации дочерних страниц. Для черновика про похмелье проверены закрытый публичный URL и отсутствие в карте сайта.
 - В Gutenberg проверка фильтра Rank Math вернула около 17,9 тыс. символов текста главной, 58 ссылок, 5 изображений и 0 форм. Повторное обновление SEO не изменило уже заполненные поля. После смены статуса статьи с черновика на опубликованную её карточка появилась в каталоге, после возврата в черновик исчезла.
+
+
+## Версия 1.2.0
+
+- Заполнены 15 материалов, для которых в источнике были только анонсы. Всего в пакете 20 полных статей. Новые тексты содержат вступление, тематические разделы, оглавление, вопросы и связанные услуги. В материалах, где это уместно, указаны источники. Сведения о медицинском рецензировании новых текстов не добавлялись.
+- После импорта с публикацией проверены 20 статей с HTTP 200 и их карточки в разделе статей. Анонсы, перенесённые ранее и оставшиеся в исходном виде, дополнены на тех же URL.
+- Исправлено недействительное правило ширины Tailwind. Основной контейнер и внутренний контейнер шапки ограничены 94% ширины окна или 1600 px. Мобильные отступы сохранены.
+- Проверены все 49 страниц пакета анализатором Rank Math 1.0.284 на HTML, сформированном PHP из полей SCF, со сниппетами и фокусными фразами пакета. В колонке «Оставшиеся замечания» перечислены проверки с частичным или нулевым баллом. Для всех страниц выключена отдельная оценка Content AI. Оценка в установленном WordPress может меняться в зависимости от версии плагина, настроек и содержимого после правок. Публичные URL с транслитерацией сохранены.
+
+**49 из 49 страниц набрали 80 или выше**, диапазон 80–87.
+
+| Страница | Rank Math | Оставшиеся замечания |
+|---|---:|---|
+| `/` | 87 | плотность фразы |
+| `/uslugi/` | 80 | медиа, Alt, плотность фразы |
+| `/narkolog-na-dom/` | 82 | медиа, Alt, плотность фразы |
+| `/vyvod-iz-zapoya/` | 86 | медиа, Alt, плотность фразы |
+| `/vyvod-iz-zapoya-na-domu/` | 82 | медиа, Alt, плотность фразы |
+| `/vyvod-iz-zapoya-v-stacionare/` | 82 | медиа, Alt, плотность фразы |
+| `/alkogolnaya-intoksikaciya/` | 82 | медиа, Alt, плотность фразы |
+| `/alkogolnaya-abstinenciya/` | 82 | медиа, Alt, плотность фразы |
+| `/kapelnicy/` | 85 | медиа, Alt, плотность фразы |
+| `/kapelnicy-na-domu/` | 82 | медиа, Alt, плотность фразы |
+| `/kodirovanie/` | 82 | медиа, Alt, плотность фразы |
+| `/lechenie-alkogolizma/` | 82 | медиа, Alt, плотность фразы |
+| `/lechenie-narkomanii/` | 82 | медиа, Alt, плотность фразы |
+| `/stacionar/` | 82 | медиа, Alt, плотность фразы |
+| `/konsultaciya-narkologa/` | 85 | медиа, Alt, плотность фразы |
+| `/klinicheskiy-psiholog/` | 82 | медиа, Alt, плотность фразы |
+| `/vrach-na-dom/` | 82 | медиа, Alt, плотность фразы |
+| `/medicinskie-procedury-na-domu/` | 85 | медиа, Alt, плотность фразы |
+| `/analizy-na-domu/` | 82 | медиа, Alt, плотность фразы |
+| `/perevozka-lezhachih-bolnyh/` | 85 | медиа, Alt, плотность фразы |
+| `/medicinskoe-dezhurstvo/` | 82 | медиа, Alt, плотность фразы |
+| `/ceny/` | 81 | медиа, фраза в подзаголовках, Alt |
+| `/vrachi/` | 85 | медиа, объём |
+| `/o-klinike/` | 81 | медиа, Alt, объём |
+| `/otzyvy/` | 81 | медиа, Alt, объём |
+| `/stati/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/kak-ponyat-chto-nuzhna-pomoshch-narkologa/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/chto-delat-esli-blizkiy-v-zapoe/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/chem-opasen-dlitelnyy-zapoy/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/alkogolnaya-abstinenciya-simptomy/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/kogda-nuzhna-pomoshch-pri-intoksikacii/` | 80 | медиа, Alt, плотность фразы |
+| `/kontakty/` | 81 | медиа, Alt, объём |
+| `/platnye-uslugi/` | 85 | медиа, Alt |
+| `/privacy-policy/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/chem-otlichaetsya-pohmele-ot-abstinencii/` | 80 | медиа, Alt, плотность фразы |
+| `/stati/kogda-neobhodim-stacionar/` | 85 | медиа, Alt |
+| `/stati/kak-prohodit-vyzov-narkologa-na-dom/` | 81 | медиа, Alt, объём |
+| `/stati/kak-prohodit-konsultaciya-narkologa/` | 81 | медиа, Alt, объём |
+| `/stati/ot-chego-zavisit-stoimost-vyvoda-iz-zapoya/` | 85 | медиа, Alt |
+| `/stati/chto-takoe-alkogolnaya-zavisimost/` | 81 | медиа, Alt, объём |
+| `/stati/kak-pogovorit-s-blizkim-o-lechenii/` | 85 | медиа, Alt |
+| `/stati/kodirovanie-pokazaniya-i-ogranicheniya/` | 81 | медиа, Alt, объём |
+| `/stati/chto-delat-posle-lecheniya/` | 81 | медиа, Alt, плотность фразы |
+| `/stati/kak-rodstvenniki-mogut-podderzhat/` | 81 | медиа, Alt, объём |
+| `/stati/vrachebnaya-tayna/` | 81 | медиа, Alt, объём |
+| `/stati/pochemu-nelzya-samostoyatelno-naznachat-preparaty/` | 81 | медиа, Alt, объём |
+| `/stati/rabota-klinicheskogo-psihologa-pri-zavisimosti/` | 81 | медиа, Alt, плотность фразы |
+| `/stati/kak-podgotovitsya-k-konsultacii/` | 81 | медиа, Alt, объём |
+| `/stati/profilaktika-sryvov/` | 81 | медиа, Alt, объём |
